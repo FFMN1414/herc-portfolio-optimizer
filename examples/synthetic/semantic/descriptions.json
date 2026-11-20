@@ -1,0 +1,46 @@
+{
+  "SIMBANK": [
+    {
+      "text": "This fictional issuer operates in commercial banking. Its principal activities are working capital loans and deposit accounts. The people purchasing these services work at regional manufacturers. New customers evaluate the issuer on its delivery record and capacity. The company operates deposit branches and loan offices and uses those facilities to deliver working capital loans and deposit accounts. Its sales staff negotiate agreements directly with regional manufacturers. The contracts cover the quantity purchased and the timing of delivery. Changes in the volume ordered by regional manufacturers affect the use of available facilities. The main sources of uncertainty for the company are credit losses and changes in funding costs. Management monitors the cost of running deposit branches and loan offices when it considers expanding its activities. Spending on new capacity depends on signed customer commitments and the expected demand for working capital loans and deposit accounts. Existing customers in the region can also buy from other companies that specialize in commercial banking. Most operating employees provide services at deposit branches and loan offices. The directors review risks arising from credit losses and changes in funding costs when they plan next year's spending. The business description and all dates and figures in this small worked example were created for software testing.",
+      "chars": 1415,
+      "truncated": false,
+      "accession": "fictional-SIMBANK",
+      "filing_date": "2023-06-30",
+      "doc_url": "examples/make_example.py",
+      "text_sha256": "25ee63b8bb150c0c88f6894d5b1edca8aa1fbb8441d95118cb0618dab9cd075e"
+    }
+  ],
+  "SIMCHIP": [
+    {
+      "text": "This fictional issuer operates in semiconductor design. Its principal activities are power management chips and integrated circuits. The people purchasing these services work at industrial equipment makers. New customers evaluate the issuer on its delivery record and capacity. The company operates design centers and contract foundries and uses those facilities to deliver power management chips and integrated circuits. Its sales staff negotiate agreements directly with industrial equipment makers. The contracts cover the quantity purchased and the timing of delivery. Changes in the volume ordered by industrial equipment makers affect the use of available facilities. The main sources of uncertainty for the company are wafer shortages and slow design wins. Management monitors the cost of running design centers and contract foundries when it considers expanding its activities. Spending on new capacity depends on signed customer commitments and the expected demand for power management chips and integrated circuits. Existing customers in the region can also buy from other companies that specialize in semiconductor design. Most operating employees provide services at design centers and contract foundries. The directors review risks arising from wafer shortages and slow design wins when they plan next year's spending. The business description and all dates and figures in this small worked example were created for software testing.",
+      "chars": 1446,
+      "truncated": false,
+      "accession": "fictional-SIMCHIP",
+      "filing_date": "2023-06-30",
+      "doc_url": "examples/make_example.py",
+      "text_sha256": "888392c99caf16c3e17d62c5be40c2190407f6b39555b1f8731206eff088058e"
+    }
+  ],
+  "SIMFOOD": [
+    {
+      "text": "This fictional issuer operates in food processing. Its principal activities are frozen vegetables and packaged fruit. The people purchasing these services work at regional grocery chains. New customers evaluate the issuer on its delivery record and capacity. The company operates packing plants and cold storage warehouses and uses those facilities to deliver frozen vegetables and packaged fruit. Its sales staff negotiate agreements directly with regional grocery chains. The contracts cover the quantity purchased and the timing of delivery. Changes in the volume ordered by regional grocery chains affect the use of available facilities. The main sources of uncertainty for the company are poor harvests and higher refrigeration costs. Management monitors the cost of running packing plants and cold storage warehouses when it considers expanding its activities. Spending on new capacity depends on signed customer commitments and the expected demand for frozen vegetables and packaged fruit. Existing customers in the region can also buy from other companies that specialize in food processing. Most operating employees provide services at packing plants and cold storage warehouses. The directors review risks arising from poor harvests and higher refrigeration costs when they plan next year's spending. The business description and all dates and figures in this small worked example were created for software testing.",
+      "chars": 1425,
+      "truncated": false,
+      "accession": "fictional-SIMFOOD",
+      "filing_date": "2023-06-30",
+      "doc_url": "examples/make_example.py",
+      "text_sha256": "f7deb0611b7bc50cd26368c949d3d7e0b602f0baad4059a219f379d549ec3e35"
+    }
+  ],
+  "SIMRAIL": [
+    {
+      "text": "This fictional issuer operates in freight transport. Its principal activities are rail freight and intermodal shipments. The people purchasing these services work at shippers and port operators. New customers evaluate the issuer on its delivery record and capacity. The company operates rail terminals and switching yards and uses those facilities to deliver rail freight and intermodal shipments. Its sales staff negotiate agreements directly with shippers and port operators. The contracts cover the quantity purchased and the timing of delivery. Changes in the volume ordered by shippers and port operators affect the use of available facilities. The main sources of uncertainty for the company are fuel prices and network congestion. Management monitors the cost of running rail terminals and switching yards when it considers expanding its activities. Spending on new capacity depends on signed customer commitments and the expected demand for rail freight and intermodal shipments. Existing customers in the region can also buy from other companies that specialize in freight transport. Most operating employees provide services at rail terminals and switching yards. The directors review risks arising from fuel prices and network congestion when they plan next year's spending. The business description and all dates and figures in this small worked example were created for software testing.",
+      "chars": 1400,
+      "truncated": false,
+      "accession": "fictional-SIMRAIL",
+      "filing_date": "2023-06-30",
+      "doc_url": "examples/make_example.py",
+      "text_sha256": "83bcc301d1e279befe0a627aca72f29408fcb28b8ca89562bc95f59a8279810c"
+    }
+  ]
+}

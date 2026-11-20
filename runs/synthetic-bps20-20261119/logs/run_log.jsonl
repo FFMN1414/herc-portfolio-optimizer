@@ -1,0 +1,12 @@
+{"ts": "2026-11-18T16:58:08.039395+00:00", "step": "data_quality", "message": "panel (269, 4); fixed universe; dropped dates=0"}
+{"ts": "2026-11-18T16:58:08.514798+00:00", "step": "semantic_embed", "message": "4 filing vectors, 3 dated matrices"}
+{"ts": "2026-11-18T17:26:54.950711+00:00", "step": "model_a", "message": "OOS 140 days; gross ES=0.018561 ann_ret=-16.4586%"}
+{"ts": "2026-11-18T17:26:55.411427+00:00", "step": "model_b", "message": "OOS 140 days; gross ES=0.019834 ann_ret=-16.7102%"}
+{"ts": "2026-11-18T17:26:55.802055+00:00", "step": "model_c", "message": "lambda=0.0: ES=0.019834 ann_ret=-16.7102%"}
+{"ts": "2026-11-18T17:26:55.804959+00:00", "step": "model_c", "message": "lambda=0.25: ES=0.019834 ann_ret=-16.7102%"}
+{"ts": "2026-11-18T17:26:55.807712+00:00", "step": "model_c", "message": "lambda=0.5: ES=0.019834 ann_ret=-16.7102%"}
+{"ts": "2026-11-18T17:26:55.810348+00:00", "step": "model_c", "message": "lambda=0.75: ES=0.020032 ann_ret=-16.2396%"}
+{"ts": "2026-11-18T17:26:55.812915+00:00", "step": "model_c", "message": "lambda=1.0: ES=0.020032 ann_ret=-16.2396%"}
+{"ts": "2026-11-18T17:26:55.813084+00:00", "step": "model_c", "message": "grid done"}
+{"ts": "2026-11-18T17:26:56.714798+00:00", "step": "model_d", "message": "OOS 140 days; gross ES=0.019822 ann_ret=-16.4411%; fallbacks=0"}
+{"ts": "2026-11-18T17:27:09.981503+00:00", "step": "evaluate", "message": "comparison + ablation + sensitivities + figures written"}

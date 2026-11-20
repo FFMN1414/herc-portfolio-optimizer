@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-11-19T08:47:55.867180+00:00",
+  "checks": {
+    "duplicate_dates": 0,
+    "first_date": "2018-01-02",
+    "last_date": "2024-12-31",
+    "declared_start": "2018-01-01",
+    "declared_end": "2024-12-31",
+    "tickers_dropped": [],
+    "tickers_kept": [
+      "ADBE",
+      "BAC",
+      "CRM",
+      "DIS",
+      "HD",
+      "KO",
+      "NFLX",
+      "ORCL",
+      "PEP",
+      "WMT"
+    ],
+    "dates_dropped_for_any_nan": 0,
+    "max_consecutive_identical_close_by_ticker": {
+      "ADBE": 2,
+      "BAC": 2,
+      "CRM": 2,
+      "DIS": 2,
+      "HD": 2,
+      "KO": 3,
+      "NFLX": 2,
+      "ORCL": 2,
+      "PEP": 2,
+      "WMT": 2
+    },
+    "stale_threshold_days": 10,
+    "stale_flags": {},
+    "n_obs": 1760,
+    "panel_shape": [
+      1760,
+      10
+    ]
+  },
+  "files": {
+    "raw_prices": {
+      "root": "input_data",
+      "path": "raw/prices.csv",
+      "sha256": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0"
+    },
+    "prices_aligned": {
+      "root": "processed",
+      "path": "prices_aligned.csv",
+      "sha256": "ab1d22f0ddb4880ef6467b802707c79ca129811d568a2cedf56cac2e1cd1a0ff"
+    },
+    "returns": {
+      "root": "processed",
+      "path": "returns.csv",
+      "sha256": "98c8c5c83f112f8adbac2c44a809cc3f01a9df5feda520acb949ea3b5c9e484c"
+    }
+  },
+  "missing_data_rule": "Abort on missing or nonpositive prices for the fixed universe"
+}

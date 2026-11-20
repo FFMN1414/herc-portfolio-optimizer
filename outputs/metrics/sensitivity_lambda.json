@@ -1,0 +1,60 @@
+{
+  "sensitivity_lambda": [
+    {
+      "lambda": 0.0,
+      "n_days": 753,
+      "cvar95_daily": 0.029966626865300373,
+      "max_drawdown": -0.25752709307390786,
+      "ann_vol": 0.19605179594185843,
+      "ann_return": 0.08787318247387202,
+      "sharpe": 0.5276879672920507,
+      "total_turnover": 3.659510566982365,
+      "avg_hhi": 0.12220764139051232
+    },
+    {
+      "lambda": 0.25,
+      "n_days": 753,
+      "cvar95_daily": 0.023923624762467753,
+      "max_drawdown": -0.20450170710715265,
+      "ann_vol": 0.16912719527523393,
+      "ann_return": 0.14398223852137715,
+      "sharpe": 0.8800390687844428,
+      "total_turnover": 2.742213815063709,
+      "avg_hhi": 0.09989327513846773
+    },
+    {
+      "lambda": 0.5,
+      "n_days": 753,
+      "cvar95_daily": 0.02556418091850352,
+      "max_drawdown": -0.20450170710715243,
+      "ann_vol": 0.17639584566339298,
+      "ann_return": 0.1915927932047173,
+      "sharpe": 1.0822446926178606,
+      "total_turnover": 2.0814238840450763,
+      "avg_hhi": 0.0894043617020344
+    },
+    {
+      "lambda": 0.75,
+      "n_days": 753,
+      "cvar95_daily": 0.028336897017383476,
+      "max_drawdown": -0.20487184507222866,
+      "ann_vol": 0.1906279410470966,
+      "ann_return": 0.10403064913700609,
+      "sharpe": 0.6145950880092342,
+      "total_turnover": 2.843851834346794,
+      "avg_hhi": 0.23128472564668726
+    },
+    {
+      "lambda": 1.0,
+      "n_days": 753,
+      "cvar95_daily": 0.042337832328572966,
+      "max_drawdown": -0.44459822579515884,
+      "ann_vol": 0.28861586930889727,
+      "ann_return": 0.22732386769687282,
+      "sharpe": 0.8538769342507605,
+      "total_turnover": 4.949798008204025,
+      "avg_hhi": 0.28519233643177067
+    }
+  ],
+  "note": "lambda=0 must reproduce Model B (ablation identity; verified in Agent 3 audit)"
+}

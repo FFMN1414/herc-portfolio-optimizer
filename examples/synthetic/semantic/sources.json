@@ -1,0 +1,9 @@
+{
+  "source": "Synthetic fixed-seed price panel and fictional issuer descriptions",
+  "valid_trade_dates": [
+    "2024-01-01",
+    "2024-04-01",
+    "2024-07-01"
+  ],
+  "example_vectors_sha256": "8db70eb4dc24ace927c34f31566560ab10f4ab6fca33885115270202c6959464"
+}

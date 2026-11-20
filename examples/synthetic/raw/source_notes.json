@@ -1,0 +1,10 @@
+{
+  "source": "Synthetic fixed-seed price panel and fictional issuer descriptions",
+  "seed": 4000,
+  "requested_period": {
+    "start": "2023-07-03",
+    "end": "2024-07-12"
+  },
+  "calendar": "Weekdays including holidays",
+  "currency": "Simulated USD"
+}

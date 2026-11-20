@@ -1,0 +1,11 @@
+--- examples/synthetic/experiment.yaml	2026-11-19 00:00:04
++++ runs/synthetic-bps20-20261119/experiment.yaml	2026-11-19 00:57:28
+@@ -36,7 +36,7 @@
+   allow_leverage: false
+   allow_short: false
+ costs:
+-  one_way_bps: 10
++  one_way_bps: 20
+ metrics:
+   cvar_alpha: 0.95
+   rf_annual: 0.0

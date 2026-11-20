@@ -1,0 +1,25 @@
+# dependencies.yaml — herc-cvar-portfolio-swarm startup dependency check
+#
+# Populated from the Stage 2 local auto-matching scan (2026-11-18):
+# Python 3.13 venv with numpy/pandas/scipy/scikit-learn/cvxpy/yfinance/
+# fastembed/matplotlib/pyyaml/pytest available; git + curl on PATH.
+# No installed SKILL.md-based skill is required by any role.
+
+skills: []
+
+tools:
+  - name: python
+    required: true
+    purpose: >-
+      Runs the data, optimization and audit pipeline in the project virtual
+      environment; without it no model or check can execute.
+  - name: curl
+    required: false
+    purpose: >-
+      Optional manual probe of SEC EDGAR / Yahoo Finance endpoints when
+      diagnosing network failures (the pipeline itself uses requests).
+  - name: git
+    required: false
+    purpose: >-
+      Records the experiment commit and enables diffing of outputs between
+      runs; not needed for a single analysis.

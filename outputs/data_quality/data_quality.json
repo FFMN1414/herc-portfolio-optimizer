@@ -1,0 +1,69 @@
+{
+  "generated_utc": "2026-11-19T08:47:58.148807+00:00",
+  "checks": {
+    "duplicate_dates": 0,
+    "first_date": "2016-01-04",
+    "last_date": "2024-12-31",
+    "declared_start": "2016-01-01",
+    "declared_end": "2024-12-31",
+    "tickers_dropped": [],
+    "tickers_kept": [
+      "AAPL",
+      "AMZN",
+      "BRK-B",
+      "CAT",
+      "GOOGL",
+      "JNJ",
+      "JPM",
+      "META",
+      "MSFT",
+      "NVDA",
+      "PG",
+      "TSLA",
+      "UNH",
+      "XOM"
+    ],
+    "dates_dropped_for_any_nan": 0,
+    "max_consecutive_identical_close_by_ticker": {
+      "AAPL": 2,
+      "AMZN": 3,
+      "BRK-B": 2,
+      "CAT": 2,
+      "GOOGL": 2,
+      "JNJ": 2,
+      "JPM": 2,
+      "META": 2,
+      "MSFT": 2,
+      "NVDA": 2,
+      "PG": 2,
+      "TSLA": 2,
+      "UNH": 2,
+      "XOM": 2
+    },
+    "stale_threshold_days": 10,
+    "stale_flags": {},
+    "n_obs": 2263,
+    "panel_shape": [
+      2263,
+      14
+    ]
+  },
+  "files": {
+    "raw_prices": {
+      "root": "input_data",
+      "path": "raw/prices.csv",
+      "sha256": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf"
+    },
+    "prices_aligned": {
+      "root": "processed",
+      "path": "prices_aligned.csv",
+      "sha256": "e92f84401a9e2a6f1544503af1f70c724148af53c8be0733d1d98f42a69f2e8d"
+    },
+    "returns": {
+      "root": "processed",
+      "path": "returns.csv",
+      "sha256": "8c0b6c5af80e2e35b2b28b57d6ff677ba259aa143991985db77770a346f79f07"
+    }
+  },
+  "missing_data_rule": "Abort on missing or nonpositive prices for the fixed universe"
+}

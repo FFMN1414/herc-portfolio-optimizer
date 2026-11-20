@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Secrets / environments (never commit)
+.env
+*.pem
+
+# Large caches
+*.parquet.tmp
+.cache/
+
+# Local market snapshots and generated filing caches
+/data/
+/data_fresh/
+**/html_cache/
+.pytest_cache/
+.ruff_cache/
+.gate.lock
+
+# Private review copies
+/Gemini-Review*.txt
+/HERC-Code-Review*.txt
+
+# Keep the recorded experiments alongside the source. Ignore new local runs.
+/runs/*
+!/runs/synthetic-bps20-20261119/
+!/runs/synthetic-bps20-20261119-base.yaml
+!/runs/synthetic-bps20-20261119-workswarm-events.jsonl
+!/runs/synthetic-bps20-reviewed/

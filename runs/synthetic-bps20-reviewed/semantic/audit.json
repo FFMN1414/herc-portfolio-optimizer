@@ -1,0 +1,14 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "model_revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+  "n_embeddings": 4,
+  "n_reused_vectors": 4,
+  "text_source": "Synthetic fixed-seed price panel and fictional issuer descriptions",
+  "n_rebalance_dates": 3,
+  "dim": 384,
+  "all_point_in_time_ok": true,
+  "descriptions_sha256": "9ca7ee4e843e91bac06f9a90488926a7234807ec27aae303f72d6249d6cea5fd",
+  "embeddings_sha256": "8db70eb4dc24ace927c34f31566560ab10f4ab6fca33885115270202c6959464",
+  "distance": "sqrt((1-cosine)/2)",
+  "words_per_chunk": 140
+}

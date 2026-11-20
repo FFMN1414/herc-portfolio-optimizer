@@ -1,0 +1,49 @@
+{
+  "generated_utc": "2026-11-19T08:47:53.538139+00:00",
+  "checks": {
+    "duplicate_dates": 0,
+    "first_date": "2023-07-03",
+    "last_date": "2024-07-12",
+    "declared_start": "2023-07-03",
+    "declared_end": "2024-07-12",
+    "tickers_dropped": [],
+    "tickers_kept": [
+      "SIMBANK",
+      "SIMCHIP",
+      "SIMFOOD",
+      "SIMRAIL"
+    ],
+    "dates_dropped_for_any_nan": 0,
+    "max_consecutive_identical_close_by_ticker": {
+      "SIMBANK": 1,
+      "SIMCHIP": 1,
+      "SIMFOOD": 1,
+      "SIMRAIL": 1
+    },
+    "stale_threshold_days": 10,
+    "stale_flags": {},
+    "n_obs": 269,
+    "panel_shape": [
+      269,
+      4
+    ]
+  },
+  "files": {
+    "raw_prices": {
+      "root": "input_data",
+      "path": "raw/prices.csv",
+      "sha256": "1f5561e6c165627ff0be0c9f211a35037c43fc92c74848fa8c8a81571514e519"
+    },
+    "prices_aligned": {
+      "root": "processed",
+      "path": "prices_aligned.csv",
+      "sha256": "1f5561e6c165627ff0be0c9f211a35037c43fc92c74848fa8c8a81571514e519"
+    },
+    "returns": {
+      "root": "processed",
+      "path": "returns.csv",
+      "sha256": "599ea51af16ce10e0815cd780f708b58ecb89e0d8d24922dd61b70c7ade0d8d1"
+    }
+  },
+  "missing_data_rule": "Abort on missing or nonpositive prices for the fixed universe"
+}

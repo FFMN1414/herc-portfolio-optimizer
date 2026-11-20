@@ -1,0 +1,19 @@
+{"timestamp": 1795020918.2796469, "type": "team.task.created", "team_id": "cvar-portfolio-audit", "task_id": "task-1-data-analyst", "status": "pending"}
+{"timestamp": 1795020918.284239, "type": "team.task.created", "team_id": "cvar-portfolio-audit", "task_id": "task-2-optimizer", "status": "blocked"}
+{"timestamp": 1795020918.286465, "type": "team.task.created", "team_id": "cvar-portfolio-audit", "task_id": "task-3-auditor", "status": "blocked"}
+{"timestamp": 1795020918.3846421, "type": "team.member.spawned", "team_id": "cvar-portfolio-audit", "member_id": "data-analyst"}
+{"timestamp": 1795020918.4623291, "type": "team.member.spawned", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer"}
+{"timestamp": 1795020918.556972, "type": "team.member.spawned", "team_id": "cvar-portfolio-audit", "member_id": "independent-auditor"}
+{"timestamp": 1795020923.795518, "type": "team.task.claimed", "team_id": "cvar-portfolio-audit", "member_id": "data-analyst", "task_id": "task-1-data-analyst", "status": "in_progress"}
+{"timestamp": 1795021176.563414, "type": "team.task.completed", "team_id": "cvar-portfolio-audit", "member_id": "data-analyst", "task_id": "task-1-data-analyst", "status": "completed"}
+{"timestamp": 1795021176.5661619, "type": "team.task.unblocked", "team_id": "cvar-portfolio-audit", "task_id": "task-2-optimizer", "status": "pending"}
+{"timestamp": 1795022780.1440482, "type": "team.task.revoked", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer", "task_id": "task-2-optimizer", "status": "pending"}
+{"timestamp": 1795022780.165629, "type": "team.task.claimed", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer-2", "task_id": "task-2-optimizer", "status": "in_progress"}
+{"timestamp": 1795022782.7854028, "type": "team.member.shutdown", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer"}
+{"timestamp": 1795022787.275672, "type": "team.member.spawned", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer-2"}
+{"timestamp": 1795022797.531041, "type": "team.task.claimed", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer-2", "task_id": "task-2-optimizer", "status": "in_progress"}
+{"timestamp": 1795022990.220644, "type": "team.task.completed", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer-2", "task_id": "task-2-optimizer", "status": "completed"}
+{"timestamp": 1795022990.223238, "type": "team.task.unblocked", "team_id": "cvar-portfolio-audit", "task_id": "task-3-auditor", "status": "pending"}
+{"timestamp": 1795023001.7892969, "type": "team.task.claimed", "team_id": "cvar-portfolio-audit", "member_id": "independent-auditor", "task_id": "task-3-auditor", "status": "in_progress"}
+{"timestamp": 1795023025.865669, "type": "team.task.completed", "team_id": "cvar-portfolio-audit", "member_id": "portfolio-optimizer-2", "task_id": "task-2-optimizer", "status": "completed"}
+{"timestamp": 1795023156.432131, "type": "team.task.completed", "team_id": "cvar-portfolio-audit", "member_id": "independent-auditor", "task_id": "task-3-auditor", "status": "completed"}

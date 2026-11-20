@@ -1,0 +1,14 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "model_revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+  "n_embeddings": 29,
+  "n_reused_vectors": 0,
+  "text_source": "SEC EDGAR original 10-K primary documents, Item 1 Business",
+  "n_rebalance_dates": 8,
+  "dim": 384,
+  "all_point_in_time_ok": true,
+  "descriptions_sha256": "8bfec057cddb75fb1ac30a73e17413a5a02866823cdc73916181681e1a20f608",
+  "embeddings_sha256": "12de1cd11f5cf28bbb5e59a1b1355457f4d25e342b105f3d31dd9d29b406a18c",
+  "distance": "sqrt((1-cosine)/2)",
+  "words_per_chunk": 140
+}

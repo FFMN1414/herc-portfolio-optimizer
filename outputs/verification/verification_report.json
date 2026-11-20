@@ -1,0 +1,4266 @@
+{
+  "config_sha256": "8b841118950503a62caaa552e6d1758099bfd66b686bc15cecbf57689f263a06",
+  "checks": [
+    {
+      "id": "raw_to_processed_returns",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "detail": null
+    },
+    {
+      "id": "A_fully_invested",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "A_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "equal_weight_target",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "detail": null
+    },
+    {
+      "id": "A_turnover",
+      "status": "PASS",
+      "residual": 1.2212453270876722e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_cost",
+      "status": "PASS",
+      "residual": 1.3010426069826053e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_ann_vol",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.1934897514720433e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_sharpe",
+      "status": "PASS",
+      "residual": 3.1086244689504383e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_ann_vol",
+      "status": "PASS",
+      "residual": 8.326672684688674e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_max_drawdown",
+      "status": "PASS",
+      "residual": 5.551115123125783e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_ann_return",
+      "status": "PASS",
+      "residual": 2.6367796834847468e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_sharpe",
+      "status": "PASS",
+      "residual": 3.552713678800501e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_wealth_curve",
+      "status": "PASS",
+      "residual": 5.329070518200751e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "B_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "B_turnover",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_cost",
+      "status": "PASS",
+      "residual": 3.2526065174565133e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.5543122344752192e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_total_turnover",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_ann_return",
+      "status": "PASS",
+      "residual": 1.6514567491299204e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_sharpe",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_total_turnover",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_wealth_curve",
+      "status": "PASS",
+      "residual": 2.220446049250313e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "D_turnover",
+      "status": "PASS",
+      "residual": 5.551115123125783e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_cost",
+      "status": "PASS",
+      "residual": 5.421010862427522e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.0408340855860843e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_ann_vol",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_ann_return",
+      "status": "PASS",
+      "residual": 4.163336342344337e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_sharpe",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_ann_return",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_sharpe",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_avg_hhi",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_wealth_curve",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_turnover",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_cost",
+      "status": "PASS",
+      "residual": 3.2526065174565133e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.5543122344752192e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_total_turnover",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_ann_return",
+      "status": "PASS",
+      "residual": 1.6514567491299204e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_sharpe",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_total_turnover",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_turnover",
+      "status": "PASS",
+      "residual": 3.885780586188048e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_cost",
+      "status": "PASS",
+      "residual": 3.7947076036992655e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_ann_vol",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 5.551115123125783e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_ann_return",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.734723475976807e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_ann_vol",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_max_drawdown",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_ann_return",
+      "status": "PASS",
+      "residual": 1.2212453270876722e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_sharpe",
+      "status": "PASS",
+      "residual": 1.4432899320127035e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_avg_hhi",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_turnover",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_cost",
+      "status": "PASS",
+      "residual": 3.2526065174565133e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 3.8163916471489756e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_ann_vol",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_ann_return",
+      "status": "PASS",
+      "residual": 5.828670879282072e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 3.469446951953614e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_ann_return",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_sharpe",
+      "status": "PASS",
+      "residual": 2.4424906541753444e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_total_turnover",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_wealth_curve",
+      "status": "PASS",
+      "residual": 2.886579864025407e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_turnover",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_cost",
+      "status": "PASS",
+      "residual": 6.505213034913027e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 3.469446951953614e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.6514567491299204e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_sharpe",
+      "status": "PASS",
+      "residual": 3.9968028886505635e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_total_turnover",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_ann_vol",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_max_drawdown",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_ann_return",
+      "status": "PASS",
+      "residual": 1.5681900222830336e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_sharpe",
+      "status": "PASS",
+      "residual": 5.551115123125783e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_total_turnover",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_avg_hhi",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_fully_invested",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_turnover",
+      "status": "PASS",
+      "residual": 5.342948306008566e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_cost",
+      "status": "PASS",
+      "residual": 5.353248226647178e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_ann_vol",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.6375789613221059e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_sharpe",
+      "status": "PASS",
+      "residual": 2.1094237467877974e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_total_turnover",
+      "status": "PASS",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_ann_vol",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.5543122344752192e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_ann_return",
+      "status": "PASS",
+      "residual": 4.0245584642661925e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_sharpe",
+      "status": "PASS",
+      "residual": 6.328271240363392e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_total_turnover",
+      "status": "PASS",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_avg_hhi",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_cvar95_daily",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_ann_return",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_sharpe",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_cvar95_daily",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_ann_return",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_sharpe",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv",
+      "status": "PASS",
+      "residual": 3.774758283725532e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_net",
+      "status": "PASS",
+      "residual": 5.329070518200751e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_objective",
+      "status": "PASS",
+      "residual": 8.774474202777327e-13,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.700966121800147e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 3.846565427290116e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.3988831754362394e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_stationarity",
+      "status": "PASS",
+      "residual": 1.1436247504548192e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.1153172667992137e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_objective",
+      "status": "PASS",
+      "residual": 5.986183770900766e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 2.513855750674626e-12,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.1652276366014291e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 9.809496964718889e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_stationarity",
+      "status": "PASS",
+      "residual": 4.5952819327510497e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-04-01_complementarity",
+      "status": "PASS",
+      "residual": 8.654180697542652e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_objective",
+      "status": "PASS",
+      "residual": 3.64588532975052e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.4158720125501212e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 9.235847503452632e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 5.335827266139681e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_stationarity",
+      "status": "PASS",
+      "residual": 3.3175959757159035e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-07-01_complementarity",
+      "status": "PASS",
+      "residual": 4.205924533025898e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_objective",
+      "status": "PASS",
+      "residual": 5.526926485921457e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_scenario_ES",
+      "status": "PASS",
+      "residual": 2.1274142076939765e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.3675201596119457e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.5510010770446456e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_stationarity",
+      "status": "PASS",
+      "residual": 2.5961617300396256e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2022-10-03_complementarity",
+      "status": "PASS",
+      "residual": 2.669948163838376e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_objective",
+      "status": "PASS",
+      "residual": 3.490242816983624e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 1.3224268024475462e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.716122465828974e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.6892112708610796e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_stationarity",
+      "status": "PASS",
+      "residual": 7.460243534040956e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.7820973626754434e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_objective",
+      "status": "PASS",
+      "residual": 4.464484337773911e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_scenario_ES",
+      "status": "PASS",
+      "residual": 2.268540247112889e-12,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 7.250797184887858e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 5.002664948960955e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_stationarity",
+      "status": "PASS",
+      "residual": 2.611715288480809e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-04-03_complementarity",
+      "status": "PASS",
+      "residual": 4.592973786702374e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_objective",
+      "status": "PASS",
+      "residual": 1.550055223065172e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_scenario_ES",
+      "status": "PASS",
+      "residual": 8.863147526709459e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.2159184209780136e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.375861230501485e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_stationarity",
+      "status": "PASS",
+      "residual": 7.305169802407363e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-07-03_complementarity",
+      "status": "PASS",
+      "residual": 3.6758334580380767e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_objective",
+      "status": "PASS",
+      "residual": 3.27066151939448e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_scenario_ES",
+      "status": "PASS",
+      "residual": 1.497779141893378e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 9.708067683078525e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.7113307299032599e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_stationarity",
+      "status": "PASS",
+      "residual": 8.703169296353508e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2023-10-02_complementarity",
+      "status": "PASS",
+      "residual": 7.633967489301873e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_objective",
+      "status": "PASS",
+      "residual": 6.151013379196435e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_scenario_ES",
+      "status": "PASS",
+      "residual": 2.907053637076982e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 9.062371686408e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.1582962020084686e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_stationarity",
+      "status": "PASS",
+      "residual": 6.670644925321767e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-02_complementarity",
+      "status": "PASS",
+      "residual": 3.9253145417241294e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.404295512681287e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.1517881315402777e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.2858950015903758e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.4127032876842804e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 7.109357547108175e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 6.102297647541114e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 2.501523294062835e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.192647205104658e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.244087373206362e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.3896006701162875e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.753484024646923e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 6.07181031640331e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_objective",
+      "status": "PASS",
+      "residual": 8.79671335773935e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.2066755273224467e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.063158588943125e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 8.53957009272488e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_stationarity",
+      "status": "PASS",
+      "residual": 4.476356840754647e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-10-01_complementarity",
+      "status": "PASS",
+      "residual": 5.735795620510311e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_net",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_objective",
+      "status": "PASS",
+      "residual": 3.628334438454672e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 1.081077471748304e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 6.662586454764252e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.94859969773853e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_stationarity",
+      "status": "PASS",
+      "residual": 1.319486875317466e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.670652815005899e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_objective",
+      "status": "PASS",
+      "residual": 1.1486235573787695e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.458882507564094e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.909358419264876e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.236029417179708e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_stationarity",
+      "status": "PASS",
+      "residual": 9.958410318589017e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-04-01_complementarity",
+      "status": "PASS",
+      "residual": 2.4851019674703327e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_objective",
+      "status": "PASS",
+      "residual": 2.09023076624959e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 5.893241688202887e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.259446961807356e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.8280398856050937e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3107601670725444e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-07-01_complementarity",
+      "status": "PASS",
+      "residual": 2.1408702990510088e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_objective",
+      "status": "PASS",
+      "residual": 1.6991789919540423e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_scenario_ES",
+      "status": "PASS",
+      "residual": 4.755897099893819e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.937331545187604e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.2989793268802785e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_stationarity",
+      "status": "PASS",
+      "residual": 5.9330822477221545e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2022-10-03_complementarity",
+      "status": "PASS",
+      "residual": 1.0085241836292027e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_objective",
+      "status": "PASS",
+      "residual": 2.219106842726859e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 6.202512951632105e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.4901651841122714e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 9.195238320769406e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_stationarity",
+      "status": "PASS",
+      "residual": 4.435421585569088e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-01-03_complementarity",
+      "status": "PASS",
+      "residual": 1.0616944235182888e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_objective",
+      "status": "PASS",
+      "residual": 7.647980512781594e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.1129640900060105e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.142204618866167e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 3.019630726019962e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_stationarity",
+      "status": "PASS",
+      "residual": 1.6125640378561457e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-04-03_complementarity",
+      "status": "PASS",
+      "residual": 1.1765570476178876e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_objective",
+      "status": "PASS",
+      "residual": 1.5618523835359e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_scenario_ES",
+      "status": "PASS",
+      "residual": 7.113200457938034e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.217463878131156e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 8.435224740921399e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_stationarity",
+      "status": "PASS",
+      "residual": 6.967803223290048e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-07-03_complementarity",
+      "status": "PASS",
+      "residual": 9.451321348798281e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_objective",
+      "status": "PASS",
+      "residual": 1.7181388256570784e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_scenario_ES",
+      "status": "PASS",
+      "residual": 6.460631976456521e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.0751539936126875e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.3155539985442175e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_stationarity",
+      "status": "PASS",
+      "residual": 1.6240957023683222e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2023-10-02_complementarity",
+      "status": "PASS",
+      "residual": 8.16777532972484e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_objective",
+      "status": "PASS",
+      "residual": 1.7493013634850563e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_scenario_ES",
+      "status": "PASS",
+      "residual": 6.834953814619075e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.489015131836638e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_stationarity",
+      "status": "PASS",
+      "residual": 1.5258352359381888e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-02_complementarity",
+      "status": "PASS",
+      "residual": 2.4505164834195767e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.0414850365746418e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 8.154671522185799e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.188797308486315e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.3324653880264492e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 8.721570132763645e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 8.632664811180201e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 1.009236513804801e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.005846206286876e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.528651396222386e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.302503673834444e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.607775712564319e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 5.289988044691236e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_objective",
+      "status": "PASS",
+      "residual": 3.911947155099682e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.5500218636927758e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.2382869035709732e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 3.1869160088682236e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_stationarity",
+      "status": "PASS",
+      "residual": 2.1230783797676622e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-10-01_complementarity",
+      "status": "PASS",
+      "residual": 1.8183590340810647e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv",
+      "status": "PASS",
+      "residual": 1.865174681370263e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_net",
+      "status": "PASS",
+      "residual": 1.9317880628477724e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_primal",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_objective",
+      "status": "PASS",
+      "residual": 2.1197402166883705e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.4762220591523404e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 3.7758741966431586e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_stationarity",
+      "status": "PASS",
+      "residual": 5.9188149936773016e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-01-03_complementarity",
+      "status": "PASS",
+      "residual": 7.681664563845358e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_primal",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_objective",
+      "status": "PASS",
+      "residual": 1.9944002005445327e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.266118158168725e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.2766050423193036e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_stationarity",
+      "status": "PASS",
+      "residual": 5.369645172947912e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-04-01_complementarity",
+      "status": "PASS",
+      "residual": 1.0283267695491215e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_primal",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_objective",
+      "status": "PASS",
+      "residual": 1.5508015704934763e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 2.5275724748824197e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.922362824480217e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 8.662515149637784e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_stationarity",
+      "status": "PASS",
+      "residual": 3.574092355407288e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-07-01_complementarity",
+      "status": "PASS",
+      "residual": 1.6348201428788435e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_primal",
+      "status": "PASS",
+      "residual": 1.9984014443252818e-15,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_objective",
+      "status": "PASS",
+      "residual": 1.2590568032599947e-09,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_scenario_ES",
+      "status": "PASS",
+      "residual": 2.0514080775450716e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.6139405506487847e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 7.0457528700274e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_stationarity",
+      "status": "PASS",
+      "residual": 2.9346098218141492e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2022-10-03_complementarity",
+      "status": "PASS",
+      "residual": 1.8834164413047673e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_primal",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_objective",
+      "status": "PASS",
+      "residual": 7.805353585688124e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 1.272405203071233e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.561691385214118e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_stationarity",
+      "status": "PASS",
+      "residual": 6.382536721361021e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.1509731831215794e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_primal",
+      "status": "PASS",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_objective",
+      "status": "PASS",
+      "residual": 6.243455960563971e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_scenario_ES",
+      "status": "PASS",
+      "residual": 1.7490401447898967e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.884079513715726e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_stationarity",
+      "status": "PASS",
+      "residual": 1.6118039125601058e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-04-03_complementarity",
+      "status": "PASS",
+      "residual": 3.882788798297096e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_primal",
+      "status": "PASS",
+      "residual": 1.5543122344752192e-15,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_objective",
+      "status": "PASS",
+      "residual": 9.072099182994009e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.125756534961603e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.0139765693750746e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_stationarity",
+      "status": "PASS",
+      "residual": 1.8512905208822872e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-07-03_complementarity",
+      "status": "PASS",
+      "residual": 5.122846285476775e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_primal",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_objective",
+      "status": "PASS",
+      "residual": 1.750816713830261e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_scenario_ES",
+      "status": "PASS",
+      "residual": 4.677203064279837e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.0253445448537022e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_stationarity",
+      "status": "PASS",
+      "residual": 3.7293230725765625e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2023-10-02_complementarity",
+      "status": "PASS",
+      "residual": 3.047123643782991e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_primal",
+      "status": "PASS",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_objective",
+      "status": "PASS",
+      "residual": 3.542063170547394e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_scenario_ES",
+      "status": "PASS",
+      "residual": 9.98880662475831e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.200442160235852e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_stationarity",
+      "status": "PASS",
+      "residual": 8.787182093072943e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-02_complementarity",
+      "status": "PASS",
+      "residual": 2.868059306329049e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 6.930177473551957e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.9564581217791294e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.233105914408508e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 4.484765248058409e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 2.027028269363681e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 4.2937299549183905e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.2084590360739353e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 9.432232772610405e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3711953794626197e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 7.27918458510286e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_objective",
+      "status": "PASS",
+      "residual": 1.3639786522468e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.840623245155993e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.230087225996158e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_stationarity",
+      "status": "PASS",
+      "residual": 3.564895711960503e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-10-01_complementarity",
+      "status": "PASS",
+      "residual": 1.103225662064656e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv",
+      "status": "PASS",
+      "residual": 2.55351295663786e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_net",
+      "status": "PASS",
+      "residual": 1.4988010832439613e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_objective",
+      "status": "PASS",
+      "residual": 2.3959029205045113e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 4.6070050247034497e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 7.550973735170885e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 8.284796459978594e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_stationarity",
+      "status": "PASS",
+      "residual": 4.0673087120524087e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.058584813269326e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_objective",
+      "status": "PASS",
+      "residual": 1.148217632085391e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.457660133281656e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.909750466770447e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.236081111939292e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_stationarity",
+      "status": "PASS",
+      "residual": 9.958416979927165e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-04-01_complementarity",
+      "status": "PASS",
+      "residual": 2.4851444157525418e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_objective",
+      "status": "PASS",
+      "residual": 2.0903417885520525e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 5.893535143209044e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.25932900061099e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.8280537633929015e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3107599450279395e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-07-01_complementarity",
+      "status": "PASS",
+      "residual": 2.1408808047528127e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_objective",
+      "status": "PASS",
+      "residual": 1.6991741347283096e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_scenario_ES",
+      "status": "PASS",
+      "residual": 4.755883504818852e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.9373357085239462e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.2989814085484497e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_stationarity",
+      "status": "PASS",
+      "residual": 5.933080027276105e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2022-10-03_complementarity",
+      "status": "PASS",
+      "residual": 1.0085257998309776e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_objective",
+      "status": "PASS",
+      "residual": 2.219106842726859e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 6.202512951632094e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.490165878001662e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 9.195234851322454e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_stationarity",
+      "status": "PASS",
+      "residual": 4.435421363524483e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-01-03_complementarity",
+      "status": "PASS",
+      "residual": 1.06169445420325e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_objective",
+      "status": "PASS",
+      "residual": 7.647980512781594e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.1129640900060105e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.142204618866167e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 3.019630726019962e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_stationarity",
+      "status": "PASS",
+      "residual": 1.6125640378561457e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-04-03_complementarity",
+      "status": "PASS",
+      "residual": 1.1765570476178876e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_objective",
+      "status": "PASS",
+      "residual": 2.1406473815765992e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_scenario_ES",
+      "status": "PASS",
+      "residual": 7.814956960906691e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 9.946927309600895e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.959035794170006e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_stationarity",
+      "status": "PASS",
+      "residual": 2.0367447062241695e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-07-03_complementarity",
+      "status": "PASS",
+      "residual": 1.4890086270875714e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_objective",
+      "status": "PASS",
+      "residual": 1.7181388256570784e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_scenario_ES",
+      "status": "PASS",
+      "residual": 6.46063197645652e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.0751539936126875e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.3155536515995223e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_stationarity",
+      "status": "PASS",
+      "residual": 1.6240957245727827e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2023-10-02_complementarity",
+      "status": "PASS",
+      "residual": 8.167775394860649e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_objective",
+      "status": "PASS",
+      "residual": 1.5080922621812931e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_scenario_ES",
+      "status": "PASS",
+      "residual": 7.848657190782008e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.7140789615742733e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 5.360364929707373e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_stationarity",
+      "status": "PASS",
+      "residual": 3.9234504534135795e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-02_complementarity",
+      "status": "PASS",
+      "residual": 2.2520772852326896e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.879703420166635e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.5357812914919306e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.94923416086246e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.1482897965819916e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 8.03763944290381e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 3.14893346831772e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 7.322080441962697e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.9151436461697777e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.3257003134148349e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.6820386189729817e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.89237336911674e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 1.5100102574770902e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_objective",
+      "status": "PASS",
+      "residual": 3.5337375386967906e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.878893886303799e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 7.065040566467395e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.4296893530163501e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_stationarity",
+      "status": "PASS",
+      "residual": 1.033895458135703e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-10-01_complementarity",
+      "status": "PASS",
+      "residual": 1.3002475527227682e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_objective",
+      "status": "PASS",
+      "residual": 3.628334438454672e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 1.081077471748304e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 6.662586454764252e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.94859969773853e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_stationarity",
+      "status": "PASS",
+      "residual": 1.319486875317466e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2022-01-03_complementarity",
+      "status": "PASS",
+      "residual": 2.670652815005899e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_objective",
+      "status": "PASS",
+      "residual": 1.1486235573787695e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 3.458882507564094e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.909358419264876e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.236029417179708e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_stationarity",
+      "status": "PASS",
+      "residual": 9.958410318589017e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2022-04-01_complementarity",
+      "status": "PASS",
+      "residual": 2.4851019674703327e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_objective",
+      "status": "PASS",
+      "residual": 2.09023076624959e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 5.893241688202887e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.259446961807356e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.8280398856050937e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3107601670725444e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2022-07-01_complementarity",
+      "status": "PASS",
+      "residual": 2.1408702990510088e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_objective",
+      "status": "PASS",
+      "residual": 1.6991789919540423e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_scenario_ES",
+      "status": "PASS",
+      "residual": 4.755897099893819e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.937331545187604e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.2989793268802785e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_stationarity",
+      "status": "PASS",
+      "residual": 5.9330822477221545e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2022-10-03_complementarity",
+      "status": "PASS",
+      "residual": 1.0085241836292027e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_objective",
+      "status": "PASS",
+      "residual": 2.219106842726859e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_scenario_ES",
+      "status": "PASS",
+      "residual": 6.202512951632105e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.4901651841122714e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 9.195238320769406e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_stationarity",
+      "status": "PASS",
+      "residual": 4.435421585569088e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2023-01-03_complementarity",
+      "status": "PASS",
+      "residual": 1.0616944235182888e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_objective",
+      "status": "PASS",
+      "residual": 7.647980512781594e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_scenario_ES",
+      "status": "PASS",
+      "residual": 3.1129640900060105e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.142204618866167e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 3.019630726019962e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_stationarity",
+      "status": "PASS",
+      "residual": 1.6125640378561457e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2023-04-03_complementarity",
+      "status": "PASS",
+      "residual": 1.1765570476178876e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_objective",
+      "status": "PASS",
+      "residual": 1.5618523835359e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_scenario_ES",
+      "status": "PASS",
+      "residual": 7.113200457938034e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.217463878131156e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_dual_feasibility",
+      "status": "PASS",
+      "residual": 8.435224740921399e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_stationarity",
+      "status": "PASS",
+      "residual": 6.967803223290048e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2023-07-03_complementarity",
+      "status": "PASS",
+      "residual": 9.451321348798281e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_primal",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_objective",
+      "status": "PASS",
+      "residual": 1.7181388256570784e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_scenario_ES",
+      "status": "PASS",
+      "residual": 6.460631976456521e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.0751539936126875e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.3155539985442175e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_stationarity",
+      "status": "PASS",
+      "residual": 1.6240957023683222e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2023-10-02_complementarity",
+      "status": "PASS",
+      "residual": 8.16777532972484e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_objective",
+      "status": "PASS",
+      "residual": 1.7493013634850563e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_scenario_ES",
+      "status": "PASS",
+      "residual": 6.834953814619075e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_primal_dual_gap",
+      "status": "PASS",
+      "residual": 4.489015131836638e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_stationarity",
+      "status": "PASS",
+      "residual": 1.5258352359381888e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-02_complementarity",
+      "status": "PASS",
+      "residual": 2.4505164834195767e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.0414850365746418e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 8.154671522185799e-11,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 5.188797308486315e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 1.3324653880264492e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 8.721570132763645e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 8.632664811180201e-14,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 1.009236513804801e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.005846206286876e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 8.528651396222386e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 2.302503673834444e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 1.607775712564319e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 5.289988044691236e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_objective",
+      "status": "PASS",
+      "residual": 3.911947155099682e-12,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.5500218636927758e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.2382869035709732e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 3.1869160088682236e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_stationarity",
+      "status": "PASS",
+      "residual": 2.1230783797676622e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-10-01_complementarity",
+      "status": "PASS",
+      "residual": 1.8183590340810647e-13,
+      "tolerance": 1e-07,
+      "detail": null
+    }
+  ],
+  "summary": {
+    "n_pass": 608,
+    "n_fail": 0
+  },
+  "verdict": "PASS"
+}

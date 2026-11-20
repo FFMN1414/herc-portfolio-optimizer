@@ -1,0 +1,137 @@
+{
+  "financial_anchor_cvar_control_net": {
+    "n_days": 753,
+    "cvar95_daily": 0.025567748835556382,
+    "max_drawdown": -0.21707775421135067,
+    "ann_vol": 0.16791849442254864,
+    "ann_return": 0.061118238001500236,
+    "sharpe": 0.4372726702035457,
+    "total_turnover": 3.0548391644573236,
+    "avg_hhi": 0.12634128157316155
+  },
+  "comparison": {
+    "A_equal_weight": {
+      "gross": {
+        "n_days": 753,
+        "cvar95_daily": 0.028144521893584823,
+        "max_drawdown": -0.2517226383236044,
+        "ann_vol": 0.19712279440568184,
+        "ann_return": 0.19876864073149778,
+        "sharpe": 1.0185147251586897,
+        "total_turnover": 1.2581668345535026,
+        "avg_hhi": 0.07142857142857141
+      },
+      "net": {
+        "n_days": 753,
+        "cvar95_daily": 0.028144521893584823,
+        "max_drawdown": -0.2523437226619213,
+        "ann_vol": 0.19712189755656667,
+        "ann_return": 0.19786321423309558,
+        "sharpe": 1.0146824398008976,
+        "total_turnover": 1.2581668345535026,
+        "avg_hhi": 0.07142857142857141
+      }
+    },
+    "B_herc_financial": {
+      "gross": {
+        "n_days": 753,
+        "cvar95_daily": 0.029966626865300373,
+        "max_drawdown": -0.25752709307390786,
+        "ann_vol": 0.19605179594185843,
+        "ann_return": 0.08787318247387202,
+        "sharpe": 0.5276879672920507,
+        "total_turnover": 3.659510566982365,
+        "avg_hhi": 0.12220764139051232
+      },
+      "net": {
+        "n_days": 753,
+        "cvar95_daily": 0.02996662686530037,
+        "max_drawdown": -0.25826882424965814,
+        "ann_vol": 0.19605524282876066,
+        "ann_return": 0.08617782645074833,
+        "sharpe": 0.5197241223663435,
+        "total_turnover": 3.659510566982365,
+        "avg_hhi": 0.12220764139051232
+      }
+    },
+    "C_semantic_lambda0.5": {
+      "gross": {
+        "n_days": 753,
+        "cvar95_daily": 0.02556418091850352,
+        "max_drawdown": -0.20450170710715243,
+        "ann_vol": 0.17639584566339298,
+        "ann_return": 0.1915927932047173,
+        "sharpe": 1.0822446926178606,
+        "total_turnover": 2.0814238840450763,
+        "avg_hhi": 0.0894043617020344
+      },
+      "net": {
+        "n_days": 753,
+        "cvar95_daily": 0.025564180918503515,
+        "max_drawdown": -0.20472843800904916,
+        "ann_vol": 0.17639389769055225,
+        "ann_return": 0.1903646410726706,
+        "sharpe": 1.0764043399144652,
+        "total_turnover": 2.0814238840450763,
+        "avg_hhi": 0.0894043617020344
+      }
+    },
+    "D_semantic_cvar": {
+      "gross": {
+        "n_days": 753,
+        "cvar95_daily": 0.021969440924321553,
+        "max_drawdown": -0.1831147158465436,
+        "ann_vol": 0.14955760913874522,
+        "ann_return": 0.13329798466296341,
+        "sharpe": 0.9116445384194725,
+        "total_turnover": 1.7081133512662803,
+        "avg_hhi": 0.09900518486305006
+      },
+      "net": {
+        "n_days": 753,
+        "cvar95_daily": 0.02196944092432156,
+        "max_drawdown": -0.1833021670851508,
+        "ann_vol": 0.14955377879558354,
+        "ann_return": 0.1322714156019762,
+        "sharpe": 0.9056013016316421,
+        "total_turnover": 1.7081133512662803,
+        "avg_hhi": 0.09900518486305006
+      }
+    }
+  },
+  "ablation": {
+    "semantic_effect_C_minus_B": {
+      "cvar95_daily": -0.004402445946796854,
+      "max_drawdown": 0.053025385966755434,
+      "ann_vol": -0.01965595027846545,
+      "ann_return": 0.10371961073084529,
+      "sharpe": 0.5545567253258099,
+      "total_turnover": -1.5780866829372888,
+      "avg_hhi": -0.03280327968847792
+    },
+    "cvar_effect_D_minus_C": {
+      "cvar95_daily": -0.0035947399941819655,
+      "max_drawdown": 0.021386991260608834,
+      "ann_vol": -0.026838236524647757,
+      "ann_return": -0.058294808541753895,
+      "sharpe": -0.17060015419838814,
+      "total_turnover": -0.373310532778796,
+      "avg_hhi": 0.009600823161015654
+    },
+    "note": "lower CVaR/vol and less negative drawdown indicate lower risk; lambda=0 in sensitivity_lambda equals Model B by construction"
+  },
+  "financial_anchor_cvar_control_gross": {
+    "alpha": 0.95,
+    "evaluation_alpha": 0.95,
+    "weights_file": "cvar/sensitivity/weights_blend0_alpha0.95.csv",
+    "certificate_file": "cvar/sensitivity/solutions_blend0_alpha0.95.json",
+    "n_days": 753,
+    "cvar95_daily": 0.025567748835556375,
+    "max_drawdown": -0.21557361325387303,
+    "ann_vol": 0.16792508607869974,
+    "ann_return": 0.062559291106828,
+    "sharpe": 0.4453460836384271,
+    "total_turnover": 3.0548391644573236,
+    "avg_hhi": 0.12634128157316155
+  }
+}

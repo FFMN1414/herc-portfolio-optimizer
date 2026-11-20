@@ -1,0 +1,126 @@
+{
+  "comparison": {
+    "A_equal_weight": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.018560749534499148,
+        "max_drawdown": -0.12714649420630642,
+        "ann_vol": 0.12712530414156742,
+        "ann_return": -0.16458609573726854,
+        "sharpe": -1.3508002587656651,
+        "total_turnover": 0.05939901783439372,
+        "avg_hhi": 0.25
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.018560749534499134,
+        "max_drawdown": -0.12719675344976544,
+        "ann_vol": 0.12713265389246395,
+        "ann_return": -0.1677631730034715,
+        "sharpe": -1.3806646971766943,
+        "total_turnover": 0.05939901783439372,
+        "avg_hhi": 0.25
+      }
+    },
+    "B_herc_financial": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515348,
+        "max_drawdown": -0.13356367451718065,
+        "ann_vol": 0.1335627106423359,
+        "ann_return": -0.1671024695340845,
+        "sharpe": -1.3020051467784566,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515313,
+        "max_drawdown": -0.13454319837126782,
+        "ann_vol": 0.13346855078758238,
+        "ann_return": -0.17208197689609298,
+        "sharpe": -1.3479126177946548,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      }
+    },
+    "C_semantic_lambda0.5": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515348,
+        "max_drawdown": -0.13356367451718065,
+        "ann_vol": 0.1335627106423359,
+        "ann_return": -0.1671024695340845,
+        "sharpe": -1.3020051467784566,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515313,
+        "max_drawdown": -0.13454319837126782,
+        "ann_vol": 0.13346855078758238,
+        "ann_return": -0.17208197689609298,
+        "sharpe": -1.3479126177946548,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      }
+    },
+    "D_semantic_cvar": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.01982228417081446,
+        "max_drawdown": -0.13309359498471984,
+        "ann_vol": 0.1335441326242615,
+        "ann_return": -0.16441085661100385,
+        "sharpe": -1.278062543476663,
+        "total_turnover": 0.7074436260387743,
+        "avg_hhi": 0.3002882334255352
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019822284170814455,
+        "max_drawdown": -0.1341054770464497,
+        "ann_vol": 0.13345178171558977,
+        "ann_return": -0.16952937945503008,
+        "sharpe": -1.3250485491671482,
+        "total_turnover": 0.7074436260387743,
+        "avg_hhi": 0.3002882334255352
+      }
+    }
+  },
+  "ablation": {
+    "semantic_effect_C_minus_B": {
+      "cvar95_daily": 0.0,
+      "max_drawdown": 0.0,
+      "ann_vol": 0.0,
+      "ann_return": 0.0,
+      "sharpe": 0.0,
+      "total_turnover": 0.0,
+      "avg_hhi": 0.0
+    },
+    "cvar_effect_D_minus_C": {
+      "cvar95_daily": -1.1441188700889171e-05,
+      "max_drawdown": 0.0004700795324608098,
+      "ann_vol": -1.857801807439441e-05,
+      "ann_return": 0.0026916129230806496,
+      "sharpe": 0.02394260330179354,
+      "total_turnover": 0.041086499543088184,
+      "avg_hhi": -0.00018448116731584197
+    },
+    "note": "lower CVaR/vol and less negative drawdown indicate lower risk; lambda=0 in sensitivity_lambda equals Model B by construction"
+  },
+  "financial_anchor_cvar_control_gross": {
+    "alpha": 0.95,
+    "evaluation_alpha": 0.95,
+    "weights_file": "cvar/sensitivity/weights_blend0_alpha0.95.csv",
+    "n_days": 140,
+    "cvar95_daily": 0.01982228417081446,
+    "max_drawdown": -0.13309359498471984,
+    "ann_vol": 0.1335441326242615,
+    "ann_return": -0.16441085661100385,
+    "sharpe": -1.278062543476663,
+    "total_turnover": 0.7074436260387743,
+    "avg_hhi": 0.3002882334255352
+  }
+}

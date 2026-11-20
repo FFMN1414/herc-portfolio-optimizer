@@ -1,0 +1,2061 @@
+{
+  "config_sha256": "afa34eeacc00277eb81b0857ae812aa55e93e11298cb1d4f1e3e0a6ce081c249",
+  "checks": [
+    {
+      "id": "raw_to_processed_returns",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "detail": null
+    },
+    {
+      "id": "A_fully_invested",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "A_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "equal_weight_target",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "detail": null
+    },
+    {
+      "id": "A_turnover",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_cost",
+      "status": "PASS",
+      "residual": 5.55653613398821e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 5.898059818321144e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.942890293094024e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_sharpe",
+      "status": "PASS",
+      "residual": 3.552713678800501e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_total_turnover",
+      "status": "PASS",
+      "residual": 4.996003610813204e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 4.5102810375396984e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_max_drawdown",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_ann_return",
+      "status": "PASS",
+      "residual": 7.216449660063518e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_sharpe",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_total_turnover",
+      "status": "PASS",
+      "residual": 4.996003610813204e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "A_wealth_curve",
+      "status": "PASS",
+      "residual": 6.661338147750939e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "B_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "B_turnover",
+      "status": "PASS",
+      "residual": 4.163336342344337e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_cost",
+      "status": "PASS",
+      "residual": 8.131516293641283e-20,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.2490009027033011e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.0658141036401503e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_ann_return",
+      "status": "PASS",
+      "residual": 1.942890293094024e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_sharpe",
+      "status": "PASS",
+      "residual": 1.021405182655144e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "B_wealth_curve",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_fully_invested",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "D_turnover",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_cost",
+      "status": "PASS",
+      "residual": 2.168404344971009e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.42861286636753e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_ann_vol",
+      "status": "PASS",
+      "residual": 3.0531133177191805e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_sharpe",
+      "status": "PASS",
+      "residual": 8.43769498715119e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_ann_vol",
+      "status": "PASS",
+      "residual": 3.608224830031759e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_ann_return",
+      "status": "PASS",
+      "residual": 1.6375789613221059e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_sharpe",
+      "status": "PASS",
+      "residual": 1.709743457922741e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_net_avg_hhi",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_wealth_curve",
+      "status": "PASS",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_turnover",
+      "status": "PASS",
+      "residual": 4.163336342344337e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_cost",
+      "status": "PASS",
+      "residual": 8.131516293641283e-20,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.2490009027033011e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.0658141036401503e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_ann_return",
+      "status": "PASS",
+      "residual": 1.942890293094024e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_sharpe",
+      "status": "PASS",
+      "residual": 1.021405182655144e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.0_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_turnover",
+      "status": "PASS",
+      "residual": 4.163336342344337e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_cost",
+      "status": "PASS",
+      "residual": 8.131516293641283e-20,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.2490009027033011e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.0658141036401503e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_ann_return",
+      "status": "PASS",
+      "residual": 1.942890293094024e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_sharpe",
+      "status": "PASS",
+      "residual": 1.021405182655144e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.25_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_turnover",
+      "status": "PASS",
+      "residual": 4.163336342344337e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_cost",
+      "status": "PASS",
+      "residual": 8.131516293641283e-20,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.2490009027033011e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.0658141036401503e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_ann_return",
+      "status": "PASS",
+      "residual": 1.942890293094024e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_sharpe",
+      "status": "PASS",
+      "residual": 1.021405182655144e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.5_wealth_curve",
+      "status": "PASS",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_turnover",
+      "status": "PASS",
+      "residual": 3.469446951953614e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_cost",
+      "status": "PASS",
+      "residual": 7.047314121155779e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.0408340855860843e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_ann_return",
+      "status": "PASS",
+      "residual": 1.0269562977782698e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.0436096431476471e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_total_turnover",
+      "status": "PASS",
+      "residual": 3.0531133177191805e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_max_drawdown",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_ann_return",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_sharpe",
+      "status": "PASS",
+      "residual": 7.549516567451064e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_total_turnover",
+      "status": "PASS",
+      "residual": 3.0531133177191805e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda0.75_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_fully_invested",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_long_only",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-09,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_turnover",
+      "status": "PASS",
+      "residual": 4.0245584642661925e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_cost",
+      "status": "PASS",
+      "residual": 8.131516293641283e-19,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.0408340855860843e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_ann_vol",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_max_drawdown",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_ann_return",
+      "status": "PASS",
+      "residual": 9.992007221626409e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_sharpe",
+      "status": "PASS",
+      "residual": 1.1324274851176597e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_total_turnover",
+      "status": "PASS",
+      "residual": 3.608224830031759e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_gross_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_cvar95_daily",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_n_days",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_ann_vol",
+      "status": "PASS",
+      "residual": 1.3877787807814457e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_max_drawdown",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_ann_return",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_sharpe",
+      "status": "PASS",
+      "residual": 7.549516567451064e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_total_turnover",
+      "status": "PASS",
+      "residual": 3.608224830031759e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "C_lambda1.0_net_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_cvar95_daily",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_ann_return",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_sharpe",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "semantic_effect_C_minus_B_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_cvar95_daily",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_max_drawdown",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_ann_vol",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_ann_return",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_sharpe",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_total_turnover",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar_effect_D_minus_C_avg_hhi",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv",
+      "status": "PASS",
+      "residual": 8.881784197001252e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_net",
+      "status": "PASS",
+      "residual": 1.5765166949677223e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_objective",
+      "status": "PASS",
+      "residual": 1.812247227284125e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.5656246954598464e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.3425247852593145e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_stationarity",
+      "status": "PASS",
+      "residual": 3.2152347451130936e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-01-01_complementarity",
+      "status": "PASS",
+      "residual": 1.4232522010790992e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 5.551115123125783e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 9.105532335074162e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 8.275068853167512e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.176469749744613e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 2.0370920283951932e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 8.76497936336563e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 1.502476615344861e-11,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 8.673952362407057e-10,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 2.3432238788201332e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 3.054405617319844e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.9.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 1.9188426404785165e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv",
+      "status": "PASS",
+      "residual": 8.43769498715119e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_net",
+      "status": "PASS",
+      "residual": 1.709743457922741e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_primal",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_objective",
+      "status": "PASS",
+      "residual": 1.6415525015689436e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.1951923555317097e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.5966582569970633e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_stationarity",
+      "status": "PASS",
+      "residual": 1.0732208455266345e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-01-01_complementarity",
+      "status": "PASS",
+      "residual": 7.852347880808325e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.2915240503740275e-09,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.8016670753069645e-07,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.773310500177705e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3120294628521378e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 9.692851346399358e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 8.585782952652554e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.090153049032148e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 6.653999816419454e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 5.161964855560086e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.95.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 4.2926091412951154e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv",
+      "status": "PASS",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_net",
+      "status": "PASS",
+      "residual": 9.992007221626409e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_objective",
+      "status": "PASS",
+      "residual": 3.142026187841207e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.7501240049721e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.2007644878408996e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_stationarity",
+      "status": "PASS",
+      "residual": 3.265421266718249e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-01-01_complementarity",
+      "status": "PASS",
+      "residual": 6.868186525547014e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.0040649417740752e-09,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.3741197721090073e-07,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 7.283425113024933e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 2.01129068955197e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 9.857703223573731e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 2.2301496413468236e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 9.201453380199804e-09,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 7.582409700113146e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 2.401485676983839e-10,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0.5_alpha0.99.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 1.2096150406728602e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv",
+      "status": "PASS",
+      "residual": 8.43769498715119e-15,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_net",
+      "status": "PASS",
+      "residual": 1.709743457922741e-14,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_primal",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_objective",
+      "status": "PASS",
+      "residual": 1.6415525015689436e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.1951923555317097e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.5966582569970633e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_stationarity",
+      "status": "PASS",
+      "residual": 1.0732208455266345e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-01-01_complementarity",
+      "status": "PASS",
+      "residual": 7.852347880808325e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.2915240503740275e-09,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.8016670753069645e-07,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.773310500177705e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3120294628521378e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 9.692851346399358e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 8.585782952652554e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.090153049032148e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 6.653999816419454e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 5.161964855560086e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "cvar/sensitivity/weights_blend0_alpha0.95.csv_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 4.2926091412951154e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_primal",
+      "status": "PASS",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_objective",
+      "status": "PASS",
+      "residual": 1.6415525015689436e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.1951923555317097e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.5966582569970633e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_stationarity",
+      "status": "PASS",
+      "residual": 1.0732208455266345e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-01-01_complementarity",
+      "status": "PASS",
+      "residual": 7.852347880808325e-12,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_primal",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_objective",
+      "status": "PASS",
+      "residual": 2.2915240503740275e-09,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_scenario_ES",
+      "status": "PASS",
+      "residual": 1.8016670753069645e-07,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 1.773310500177705e-09,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_stationarity",
+      "status": "PASS",
+      "residual": 1.3120294628521378e-08,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-04-01_complementarity",
+      "status": "PASS",
+      "residual": 9.692851346399358e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_primal",
+      "status": "PASS",
+      "residual": 7.771561172376096e-16,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_objective",
+      "status": "PASS",
+      "residual": 8.585782952652554e-10,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_scenario_ES",
+      "status": "PASS",
+      "residual": 4.090153049032148e-08,
+      "tolerance": 1e-06,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_primal_dual_gap",
+      "status": "PASS",
+      "residual": 6.653999816419454e-10,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_dual_feasibility",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-07,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_stationarity",
+      "status": "PASS",
+      "residual": 5.161964855560086e-09,
+      "tolerance": 0.0001,
+      "detail": null
+    },
+    {
+      "id": "D_2024-07-01_complementarity",
+      "status": "PASS",
+      "residual": 4.2926091412951154e-11,
+      "tolerance": 1e-07,
+      "detail": null
+    }
+  ],
+  "summary": {
+    "n_pass": 293,
+    "n_fail": 0
+  },
+  "verdict": "PASS"
+}

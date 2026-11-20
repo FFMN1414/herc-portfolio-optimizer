@@ -1,0 +1,69 @@
+# ============================================================================
+# Single source of truth for the HERC + CVaR experiment.
+# All scripts read this file; do not hard-code experiment parameters elsewhere.
+# ============================================================================
+
+project:
+  name: "auditable-llm-enhanced-herc-cvar"
+  version: "0.2.0"
+  description: >
+    Compare equal-weight (A), traditional HERC (B), semantic-enhanced HERC (C),
+    and semantic HERC + CVaR optimization (D) on out-of-sample tail-risk metrics.
+
+universe:
+  tickers: [AAPL, MSFT, NVDA, GOOGL, META, AMZN, TSLA, JPM, BRK-B, JNJ, UNH, XOM, PG, CAT]
+  currency: USD
+  price_adjustment: "adjusted close (yfinance Adj Close; dividends+splits adjusted)"
+
+data:
+  source: "yfinance (Yahoo Finance public API)"
+  start: "2016-01-01"
+  end: "2024-12-31"
+  # retrieval date is recorded by scripts/fetch_data.py in data/raw/source_notes.json
+  stale_threshold_days: 10       # consecutive identical adjusted prices => flagged stale
+
+split:
+  test_start: "2022-01-01"       # out-of-sample period starts here; train/test never overlap
+  train_window_years: 3          # rolling training window ending at each rebalance date
+
+rebalance:
+  frequency: "quarterly"
+  months: [1, 4, 7, 10]          # rebalance on first trading day of these months
+  # rules fixed BEFORE any test-period evaluation (no tuning on the test set)
+
+constraints:
+  long_only: true
+  fully_invested: true           # sum(w) = 1
+  max_weight: 1.0
+  allow_leverage: false
+  allow_short: false
+
+costs:
+  one_way_bps: 10                # one-way transaction cost applied to turnover at each rebalance
+
+metrics:
+  cvar_alpha: 0.95
+  rf_annual: 0.0                 # risk-free rate used in Sharpe (documented assumption)
+  annualization: 252
+
+semantic:                        # Phase 2
+  source: "sec_edgar_10k"        # SEC EDGAR 10-K 'Item 1. Business', point-in-time filing dates
+  distance: "sqrt((1 - cosine_similarity(embedding))/2)"
+  embed_model: "BAAI/bge-small-en-v1.5"   # local transformer embedding model (fastembed, CPU)
+  embed_dim: 384
+  text_cap_chars: 12000
+  herc_lambda: 0.5               # main-comparison blend for Model C and the Model D anchor
+  blend_lambda_grid: [0.0, 0.25, 0.5, 0.75, 1.0]
+  # lambda = 0.0 reproduces pure financial HERC (Model B) => clean ablation
+
+cvar_opt:
+  solver: "CLARABEL"             # reliable convex solver bundled with cvxpy
+  anchor_penalty: 0.5            # lambda_pen on ||w - w_HERC||^2 (Model D anchors to HERC)
+  alpha_grid: [0.90, 0.95, 0.99] # sensitivity experiment on confidence level
+
+verification:
+  tol_sum_weights: 1.0e-6
+  tol_long_only: 1.0e-9
+  tol_relative_cvar: 1.0e-6
+  tol_kkt_stationarity: 1.0e-4
+  tol_primal_feasibility: 1.0e-6

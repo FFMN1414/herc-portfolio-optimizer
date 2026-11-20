@@ -1,0 +1,113 @@
+{
+  "completed_utc": "2026-11-19T08:49:31.279984+00:00",
+  "verdict": "PASS",
+  "config_sha256": "afa34eeacc00277eb81b0857ae812aa55e93e11298cb1d4f1e3e0a6ce081c249",
+  "universe": [
+    "SIMBANK",
+    "SIMCHIP",
+    "SIMFOOD",
+    "SIMRAIL"
+  ],
+  "price_source": "Synthetic fixed-seed price panel and fictional issuer descriptions",
+  "test_start": "2024-01-01",
+  "metrics": {
+    "A_equal_weight": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.018560749534499148,
+        "max_drawdown": -0.12714649420630642,
+        "ann_vol": 0.12712530414156742,
+        "ann_return": -0.16458609573726854,
+        "sharpe": -1.3508002587656651,
+        "total_turnover": 0.05939901783439372,
+        "avg_hhi": 0.25
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.018560749534499134,
+        "max_drawdown": -0.12719675344976544,
+        "ann_vol": 0.12713265389246395,
+        "ann_return": -0.1677631730034715,
+        "sharpe": -1.3806646971766943,
+        "total_turnover": 0.05939901783439372,
+        "avg_hhi": 0.25
+      }
+    },
+    "B_herc_financial": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515348,
+        "max_drawdown": -0.13356367451718065,
+        "ann_vol": 0.1335627106423359,
+        "ann_return": -0.1671024695340845,
+        "sharpe": -1.3020051467784566,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515313,
+        "max_drawdown": -0.13454319837126782,
+        "ann_vol": 0.13346855078758238,
+        "ann_return": -0.17208197689609298,
+        "sharpe": -1.3479126177946548,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      }
+    },
+    "C_semantic_lambda0.5": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515348,
+        "max_drawdown": -0.13356367451718065,
+        "ann_vol": 0.1335627106423359,
+        "ann_return": -0.1671024695340845,
+        "sharpe": -1.3020051467784566,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019833725359515313,
+        "max_drawdown": -0.13454319837126782,
+        "ann_vol": 0.13346855078758238,
+        "ann_return": -0.17208197689609298,
+        "sharpe": -1.3479126177946548,
+        "total_turnover": 0.6663571264956861,
+        "avg_hhi": 0.300472714592851
+      }
+    },
+    "D_semantic_cvar": {
+      "gross": {
+        "n_days": 140,
+        "cvar95_daily": 0.01982228417081446,
+        "max_drawdown": -0.13309359498471984,
+        "ann_vol": 0.1335441326242615,
+        "ann_return": -0.16441085661100385,
+        "sharpe": -1.278062543476663,
+        "total_turnover": 0.7074436260387743,
+        "avg_hhi": 0.3002882334255352
+      },
+      "net": {
+        "n_days": 140,
+        "cvar95_daily": 0.019822284170814455,
+        "max_drawdown": -0.1341054770464497,
+        "ann_vol": 0.13345178171558977,
+        "ann_return": -0.16952937945503008,
+        "sharpe": -1.3250485491671482,
+        "total_turnover": 0.7074436260387743,
+        "avg_hhi": 0.3002882334255352
+      }
+    }
+  },
+  "audits": {
+    "verification_report.json": {
+      "n_pass": 293,
+      "n_fail": 0
+    },
+    "verification_report2.json": {
+      "n_pass": 77,
+      "n_fail": 0
+    }
+  }
+}

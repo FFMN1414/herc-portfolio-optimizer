@@ -1,0 +1,549 @@
+{
+  "config_sha256": "afa34eeacc00277eb81b0857ae812aa55e93e11298cb1d4f1e3e0a6ce081c249",
+  "checks": [
+    {
+      "id": "2024-01-01_SIMBANK_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_SIMCHIP_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_SIMFOOD_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_SIMRAIL_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_semantic_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_price_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_B_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_B_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.0_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.25_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.25_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.25_blended_distance",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.5_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.5_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.5_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.75_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.75_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_0.75_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_1.0_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_1.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-01-01_C_1.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_SIMBANK_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_SIMCHIP_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_SIMFOOD_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_SIMRAIL_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_semantic_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_price_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_B_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_B_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.0_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.25_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.25_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.25_blended_distance",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.5_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.5_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.5_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.75_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.75_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_0.75_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_1.0_allocation",
+      "status": "PASS",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_1.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-04-01_C_1.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_SIMBANK_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_SIMCHIP_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_SIMFOOD_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_SIMRAIL_reference_vector",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_semantic_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_price_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_B_allocation",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_B_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.0_allocation",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.25_allocation",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.25_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.25_blended_distance",
+      "status": "PASS",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.5_allocation",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.5_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.5_blended_distance",
+      "status": "PASS",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.75_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.75_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_0.75_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_1.0_allocation",
+      "status": "PASS",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_1.0_cluster_membership",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 0.0,
+      "detail": null
+    },
+    {
+      "id": "2024-07-01_C_1.0_blended_distance",
+      "status": "PASS",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "zero_blend_equals_price_weights",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "detail": null
+    },
+    {
+      "id": "sensitivity_lambda_0.0",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "sensitivity_lambda_0.25",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "sensitivity_lambda_0.5",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "sensitivity_lambda_0.75",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "sensitivity_lambda_1.0",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "detail": null
+    },
+    {
+      "id": "main_solver_sensitivity_identity",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    },
+    {
+      "id": "main_solver_sensitivity_identity_net",
+      "status": "PASS",
+      "residual": 0.0,
+      "tolerance": 1e-08,
+      "detail": null
+    }
+  ],
+  "summary": {
+    "n_pass": 77,
+    "n_fail": 0
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,63 @@
+{
+  "model": "D_semantic_herc_cvar",
+  "turnover_schedule": [
+    {
+      "date": "2024-01-01 00:00:00",
+      "turnover": 0.9980039920159685,
+      "cost": 0.001996007984031937
+    },
+    {
+      "date": "2024-04-01 00:00:00",
+      "turnover": 0.12382695422997689,
+      "cost": 0.00024765390845995377
+    },
+    {
+      "date": "2024-07-01 00:00:00",
+      "turnover": 0.5836166718087974,
+      "cost": 0.0011672333436175948
+    }
+  ],
+  "generated_utc": "2026-11-18T17:26:56.714539+00:00",
+  "formulation": "min eta + (1/((1-alpha)T)) sum z + (pen/2)||w - w_HERC_sem||^2 s.t. z >= -Rw - eta, z >= 0, w >= 0, sum w = 1",
+  "anchor": "semantic HERC at lambda=0.5 (D = (1-lam)*D_fin + lam*D_sem)",
+  "solver": "CLARABEL",
+  "alpha": 0.95,
+  "anchor_penalty": 0.5,
+  "semantic_lambda": 0.5,
+  "n_solver_fallbacks": 0,
+  "rebalance_dates": [
+    "2024-01-01",
+    "2024-04-01",
+    "2024-07-01"
+  ],
+  "gross_metrics": {
+    "n_days": 140,
+    "cvar95_daily": 0.01982228417081446,
+    "max_drawdown": -0.13309359498471984,
+    "ann_vol": 0.1335441326242615,
+    "ann_return": -0.16441085661100385,
+    "sharpe": -1.278062543476663,
+    "total_turnover": 0.7074436260387743,
+    "avg_hhi": 0.3002882334255352
+  },
+  "net_metrics": {
+    "n_days": 140,
+    "cvar95_daily": 0.019822284170814455,
+    "max_drawdown": -0.1341054770464497,
+    "ann_vol": 0.13345178171558977,
+    "ann_return": -0.16952937945503008,
+    "sharpe": -1.3250485491671482,
+    "total_turnover": 0.7074436260387743,
+    "avg_hhi": 0.3002882334255352
+  },
+  "files": {
+    "weights": {
+      "path": "weights/weights_D.csv",
+      "sha256": "2abc41371d29cafd753a46376cdd2f3b8da9d801fbb1924c52637af0d0cf11a8"
+    },
+    "solutions": {
+      "path": "cvar/cvar_solutions_D.json",
+      "sha256": "ad2f5d87fe3880e578dccc55cb7c56a55cab742bc8f53e24709e92c5fef9cd17"
+    }
+  }
+}
