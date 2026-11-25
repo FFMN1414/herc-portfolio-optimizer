@@ -1,0 +1,359 @@
+{
+  "package_sha256": "c669cfbbb541283cafdda5da3bdb5629ce97e5aa2b0297bb82a6532e84c014ad",
+  "packager": "installed WorkSwarm skill-creator-normal/scripts/package_skill.py",
+  "interpreter": "3.14.7",
+  "mode": "extracted package, python -I -S, no model call",
+  "examples": {
+    "external_published_vectorbt": {
+      "verdict": "PASS",
+      "exit_code": 0,
+      "metrics": {
+        "ending_nav": 500.0,
+        "total_return": 4.0,
+        "max_drawdown": 0.0,
+        "daily_cvar": 0.0,
+        "total_fees": 0.0
+      },
+      "first_difference": null,
+      "input_sha256": {
+        "prices": "bf3028d4d53d2c680c894a08e041e00eed0c4e46c6dce8f09247ea0237078f5a",
+        "weights": "34581a6c88eb449338d1dbea7329863e8234442d287f58c7dc361b2ec7660c80",
+        "claimed_metrics": "b0f5e6c7529500d556356754e0678723cff5b0b527c7d7755019b8eb27140b82"
+      }
+    },
+    "two_asset_hand_ledger": {
+      "verdict": "PASS",
+      "exit_code": 0,
+      "metrics": {
+        "ending_nav": 9000.0,
+        "total_return": -0.1089108910891089,
+        "max_drawdown": -0.12621359223300976,
+        "daily_cvar": 0.12621359223300976,
+        "total_fees": 299.99999999999994
+      },
+      "first_difference": null,
+      "input_sha256": {
+        "prices": "5556c5161cdbdcf775795d26507895d43ebca9d767d9935035bfc0e1285d8834",
+        "weights": "40af1046c0351568aec595b99574bd1d4c57dfed108216f0c8fdf8e77bb1d455",
+        "claimed_nav": "ac12ad39c364e08e8162a6d28df49e0d778a5bc3b0d5d2c6a7943f92572f76c3"
+      }
+    },
+    "deliberately_omitted_fee": {
+      "verdict": "FAIL",
+      "exit_code": 1,
+      "metrics": {
+        "ending_nav": 9000.0,
+        "total_return": -0.1089108910891089,
+        "max_drawdown": -0.12621359223300976,
+        "daily_cvar": 0.12621359223300976,
+        "total_fees": 299.99999999999994
+      },
+      "first_difference": {
+        "date": "2024-01-03",
+        "field": "net_nav",
+        "claimed": 10100.0,
+        "rebuilt": 9900.0,
+        "difference": 200.0,
+        "tolerance": 0.005,
+        "passed": false
+      },
+      "input_sha256": {
+        "prices": "5556c5161cdbdcf775795d26507895d43ebca9d767d9935035bfc0e1285d8834",
+        "weights": "40af1046c0351568aec595b99574bd1d4c57dfed108216f0c8fdf8e77bb1d455",
+        "claimed_nav": "ea50f5824415a6b39376d86f642d1b3e33c06615aa4597a2fb8ca11af27ffb1f"
+      }
+    }
+  },
+  "cached_market_replays": [
+    {
+      "case": "outputs",
+      "strategy": "A",
+      "dates": 753,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.028144521893584823,
+          "rebuilt": 0.028144521893584858,
+          "difference": -3.469446951953614e-17,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.2523437226619213,
+          "rebuilt": -0.25234372266192096,
+          "difference": -3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf",
+        "weights": "3e1ae2457605694e37b2fc89823f3f8aa46ce77568be21bc5c2b2bdf757e5a5b",
+        "claimed_metrics": "3ecbdd91f80095d728491b42e1f27a963dc06ee0a342ba182d1bdb185653b334"
+      }
+    },
+    {
+      "case": "outputs",
+      "strategy": "B",
+      "dates": 753,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.02996662686530037,
+          "rebuilt": 0.029966626865300373,
+          "difference": -3.469446951953614e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.25826882424965814,
+          "rebuilt": -0.2582688242496578,
+          "difference": -3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf",
+        "weights": "b6892eed6f0f42b964504a1cd80866ba862c5ac010a8c4db0a6873c90537f794",
+        "claimed_metrics": "1662dd97c4ffa95304700a3dadccf0f82d2e61da2d8789b8ae70709d0be360e3"
+      }
+    },
+    {
+      "case": "outputs",
+      "strategy": "C",
+      "dates": 753,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.025564180918503515,
+          "rebuilt": 0.02556418091850351,
+          "difference": 3.469446951953614e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.20472843800904916,
+          "rebuilt": -0.2047284380090495,
+          "difference": 3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf",
+        "weights": "ad16e02086dec661a398b1a582c8e342522db1865d2f0e21bc8284704d81962c",
+        "claimed_metrics": "60ade078df9072f61c27b77ccb34afb75873f99247d82fe5ecca30e8b05ff62f"
+      }
+    },
+    {
+      "case": "outputs",
+      "strategy": "D",
+      "dates": 753,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.02196944092432156,
+          "rebuilt": 0.021969440924321574,
+          "difference": -1.3877787807814457e-17,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.1833021670851508,
+          "rebuilt": -0.183302167085151,
+          "difference": 2.220446049250313e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf",
+        "weights": "b9372fc3b8865f44691ab4bba0979ee4a8b3dca36e4ff5ad13d535edac8dd8e9",
+        "claimed_metrics": "017c404577ccac209fddf5bffce5fee63a15ad99ad22699a17e0046ad6078b82"
+      }
+    },
+    {
+      "case": "outputs",
+      "strategy": "Control",
+      "dates": 753,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.025567748835556382,
+          "rebuilt": 0.025567748835556375,
+          "difference": 6.938893903907228e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.21707775421135067,
+          "rebuilt": -0.21707775421135023,
+          "difference": -4.440892098500626e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "c22054a7113b4b4abc0b4a5ea5df9696075e22ce12d8507d1fe57966c9a839cf",
+        "weights": "bb498573289c6f81f063d991d84088d46e42feafe052ea4fda5345e6475a2f69",
+        "claimed_metrics": "90d2b815c4ff9e0de2c12bb4efcb11e488a7750211be1a199f5fcc4dbc9df0ea"
+      }
+    },
+    {
+      "case": "outputs_fresh",
+      "strategy": "A",
+      "dates": 502,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.01816221156121047,
+          "rebuilt": 0.018162211561210468,
+          "difference": 3.469446951953614e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.11420801508671652,
+          "rebuilt": -0.11420801508671619,
+          "difference": -3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0",
+        "weights": "9c0163e33549d32d8d5af89b3dfdcac777312e87c0d91015b3903fbf61a2b525",
+        "claimed_metrics": "31e8855ec5f9316fca4e91301f9e765927eeb5c1c2c91521932ea56a6d694389"
+      }
+    },
+    {
+      "case": "outputs_fresh",
+      "strategy": "B",
+      "dates": 502,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.014947598747550521,
+          "rebuilt": 0.014947598747550486,
+          "difference": 3.469446951953614e-17,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.1155382630013776,
+          "rebuilt": -0.1155382630013776,
+          "difference": 0.0,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0",
+        "weights": "8139eafd024acbab0e44ec51789477feea1d6be3c4a345f5be38e253b0bad069",
+        "claimed_metrics": "098876995bce5cfe7c8f38e76d7473687b38cd16b64a04e566f4d1d0981f200e"
+      }
+    },
+    {
+      "case": "outputs_fresh",
+      "strategy": "C",
+      "dates": 502,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.01471199710601247,
+          "rebuilt": 0.014711997106012443,
+          "difference": 2.7755575615628914e-17,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.11295027525646861,
+          "rebuilt": -0.11295027525646839,
+          "difference": -2.220446049250313e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0",
+        "weights": "9513216b84642438fe01cfc0fec6b1f3ad26d5cf0134e3d4d2e90df48e44b962",
+        "claimed_metrics": "d401912192204f34b930a74fd5db30051d8f205f9e1dccb754dfb19fefd92b5b"
+      }
+    },
+    {
+      "case": "outputs_fresh",
+      "strategy": "D",
+      "dates": 502,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.014462393520246418,
+          "rebuilt": 0.014462393520246426,
+          "difference": -8.673617379884035e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.11483340491582583,
+          "rebuilt": -0.11483340491582616,
+          "difference": 3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0",
+        "weights": "c441475ebea771c8a9d31ede92b64ec0997d05351e0a8ba25a01563514455dcb",
+        "claimed_metrics": "be0ef02e0a2480349b12ccec2c3335f616cbadbbe0ee4470eb16e826e411aed9"
+      }
+    },
+    {
+      "case": "outputs_fresh",
+      "strategy": "Control",
+      "dates": 502,
+      "verdict": "PASS",
+      "checks": [
+        {
+          "field": "daily_cvar",
+          "claimed": 0.014883731197225258,
+          "rebuilt": 0.014883731197225261,
+          "difference": -3.469446951953614e-18,
+          "tolerance": 1e-08,
+          "passed": true
+        },
+        {
+          "field": "max_drawdown",
+          "claimed": -0.11559605885253776,
+          "rebuilt": -0.1155960588525381,
+          "difference": 3.3306690738754696e-16,
+          "tolerance": 1e-08,
+          "passed": true
+        }
+      ],
+      "input_sha256": {
+        "prices": "d3843ae6c299ce9c02194457001e9a028e16636a8310004e8fbb116087d103c0",
+        "weights": "0faf319fe967ad792b94a5644378a189aebc94f06ade8deca6694dc1fcdb3279",
+        "claimed_metrics": "78c81d68f625bb989e42750cd500937d116a003fbcb089e78bdd14bb7a89fd7f"
+      }
+    }
+  ]
+}

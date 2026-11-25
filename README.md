@@ -90,3 +90,9 @@ The MIT License covers the project's original source code, Team Skill definition
 The Python packages retain their own licenses. The semantic encoder uses BAAI's BGE small English v1.5 model and Qdrant's quantized ONNX conversion. [BAAI model card](https://huggingface.co/BAAI/bge-small-en-v1.5) · [Qdrant conversion](https://huggingface.co/Qdrant/bge-small-en-v1.5-onnx-Q)
 
 The four-asset example uses fictional issuers and simulated prices. Yahoo Finance prices and issuer filings obtained through SEC EDGAR remain subject to their respective terms. The real-stock cases include calculated outputs and instructions for acquiring source data.
+
+## Audit a portfolio produced by another strategy
+
+[Portfolio backtest audit](skills/portfolio-backtest-audit/SKILL.md) is a standalone regular Skill for a student or agent developer who already has target weights and wants a second calculation of reported net asset values and tail losses. Copy the skill folder by itself. Python 3.9+ is sufficient. The included examples reconcile a published vectorbt result and locate a deliberately omitted rebalance fee. The JSON report distinguishes a verified claim, a discrepancy, invalid input and a reconstruction with no claim supplied.
+
+[Community review proposal and two-minute demo](docs/community/portfolio-backtest-audit/proposal.md) · [Recorded reconciliation evidence](docs/community/portfolio-backtest-audit/evidence.json)
