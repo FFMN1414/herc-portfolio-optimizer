@@ -165,6 +165,9 @@ def check(cfg, record):
     cases = [(row, f"C_lambda{blend}", row["net"]) for row in sensitivity]
     cases.append((control, "B", result["financial_anchor_cvar_control_net"]))
     for row, anchor_model, net_metrics in cases:
+        for field in ("weights_file", "certificate_file"):
+            if not (OUT / row[field]).resolve().is_relative_to((OUT / "cvar").resolve()):
+                raise ValueError(f"{field} must point into the manifested cvar directory")
         targets = pd.read_csv(OUT / row["weights_file"], index_col=0, parse_dates=True)
         if targets.index.tolist() != dates or list(targets) != assets:
             raise ValueError("Sensitivity target axes mismatch")

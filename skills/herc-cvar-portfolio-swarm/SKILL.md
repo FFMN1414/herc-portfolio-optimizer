@@ -1,6 +1,6 @@
 ---
 name: herc-cvar-portfolio-swarm
-version: "1.1.0"
+version: "1.2.1"
 kind: swarm-skill
 description: |
   Builds and independently audits HERC portfolio allocations with optional business-semantic clustering and CVaR tail-risk optimization on public price data and SEC 10-K text.

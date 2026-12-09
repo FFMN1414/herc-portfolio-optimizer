@@ -1,4 +1,5 @@
 """Lifecycle of independent checker reports and the joint release summary."""
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -17,6 +18,8 @@ def gate(tmp_path, monkeypatch):
     (tmp_path / "metrics/comparison.json").write_text('{"comparison": {"A": {}}}')
     monkeypatch.setattr(audit_io, "OUT", tmp_path)
     monkeypatch.setattr(audit_io, "CONFIG", config)
+    monkeypatch.setattr(audit_io, "DATA", tmp_path / "inputs")
+    monkeypatch.setattr(audit_io, "PROCESSED", tmp_path / "processed")
     return tmp_path
 
 
@@ -78,3 +81,61 @@ def test_summary_write_error_is_reported(gate, monkeypatch):
     report = json.loads((gate / "verification" / B).read_text())
     assert report["checks"][-1]["id"] == "summary_publication"
     assert report["verdict"] == "FAIL"
+
+
+@pytest.mark.parametrize("relative", [
+    "inputs/raw/prices.csv", "inputs/semantic/sources.json", "processed/returns.csv",
+    "weights/model.csv", "cvar/sensitivity/certificate.json", "metrics/comparison.json",
+])
+def test_same_config_changed_artifact_requires_both_audits(gate, relative):
+    path = gate / relative
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not path.exists():
+        path.write_text("original")
+    assert check(A) == check(B) == 0
+    path.write_bytes(path.read_bytes() + b"\n")
+    assert check(B) == 0
+    assert not (gate / "summary.json").exists()
+    assert check(A) == 0
+    directory = gate / "verification"
+    identity = hashlib.sha256((directory / "artifact_manifest.json").read_bytes()).hexdigest()
+    for result in [directory / A, directory / B, gate / "summary.json"]:
+        assert audit_io.load(result)["manifest_sha256"] == identity
+
+
+def test_change_during_check_and_legacy_sibling(gate):
+    assert check(A) == 0
+    directory = gate / "verification"
+    old = audit_io.load(directory / A)
+    del old["manifest_sha256"]
+    audit_io.save(directory / A, old)
+    assert check(B) == 0
+    assert not (gate / "summary.json").exists()
+
+    def change_result(cfg, record):
+        (gate / "metrics/comparison.json").write_text('{"comparison":{"changed":true}}')
+        record("local", 0, 0)
+
+    assert audit_io.audit(change_result, A) == 1
+    assert not (gate / "summary.json").exists()
+
+
+def test_runner_uses_frozen_configuration(tmp_path, monkeypatch):
+    import run
+    original = Path(__file__).resolve().parents[1] / "examples/synthetic/experiment.yaml"
+    config = tmp_path / "user.yaml"
+    config.write_bytes(original.read_bytes())
+    out = tmp_path / "result"
+    calls = []
+
+    def run_child(cmd, env, check):
+        config.write_text("modified: true\n")
+        child_config = Path(env["EXPERIMENT_CONFIG"])
+        assert child_config == out / "experiment.yaml"
+        assert child_config.read_bytes() == original.read_bytes()
+        calls.append(Path(cmd[-1]).name)
+        (out / "summary.json").write_text('{"metrics": {}}')
+
+    monkeypatch.setattr(run.subprocess, "run", run_child)
+    run.run(config, tmp_path, out)
+    assert calls[-2:] == ["audit_portfolio.py", "audit_semantics.py"]

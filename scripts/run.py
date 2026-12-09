@@ -18,9 +18,12 @@ def run(config, data, output, acquire=False):
     output.mkdir(parents=True, exist_ok=True)
     if any(output.iterdir()):
         raise ValueError(f"Choose a new or empty output directory: {output}")
+    snapshot = output / "experiment.yaml"
+    with snapshot.open("xb") as file:
+        file.write(config.read_bytes())
     env = dict(
         os.environ,
-        EXPERIMENT_CONFIG=str(config),
+        EXPERIMENT_CONFIG=str(snapshot),
         EXPERIMENT_DATA_DIR=str(data),
         EXPERIMENT_OUT_DIR=str(output),
         EXPERIMENT_PROCESSED_DIR=str(output / "processed"),
@@ -28,9 +31,7 @@ def run(config, data, output, acquire=False):
 
     from common import load_config
 
-    cfg = load_config(config)
-    with (output / "experiment.yaml").open("xb") as file:
-        file.write(config.read_bytes())
+    cfg = load_config(snapshot)
     scripts = []
     if acquire:
         if cfg["data"]["source"].startswith("Synthetic"):

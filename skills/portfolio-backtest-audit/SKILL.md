@@ -6,6 +6,8 @@ license: MIT
 
 # Audit a portfolio backtest
 
+**What PASS means.** The reported numbers agree with a reconstruction from the supplied inputs under the stated execution and fee assumptions. The auditor cannot establish price-calendar completeness, data authenticity, availability of signals before trading, or profitability. Removing the 50 from a 100 → 50 → 100 price path hides the drawdown. A missing rebalance cannot be inferred without an expected schedule.
+
 Requires Python 3.9 or newer with the standard library. Runs offline.
 
 Use the supplied weights, price snapshot, starting cash and fee assumption. An optimizer, filings or language model are unnecessary for the calculation. Run the script relative to this skill's installed directory. Write the JSON to a new output path so the source claims remain available for inspection.
@@ -27,6 +29,8 @@ python3 scripts/audit.py --prices examples/fee-rebalance/prices.csv --weights ex
 Read the verdict and the checks actually supplied. PASS means every supplied claim matched. RECONSTRUCTED means the ledger was calculated without comparator claims. FAIL lists differences; if daily NAV was supplied, first_difference identifies the earliest divergent date. Check that day's pretrade value, amount traded, fee and net NAV against the source ledger. A difference alone does not establish the cause. INVALID describes unusable inputs. Exit codes are 0 for a match or reconstruction, 1 for a mismatch and 2 for invalid input.
 
 The JSON includes SHA-256 hashes of input bytes and the daily ledger. A match establishes numerical consistency given the inputs. It cannot detect price survivorship bias, guarantee that target signals were available on time, or establish profitability.
+
+Run `python3 examples/check_examples.py` to check all three packaged claims, including the deliberately omitted fee.
 
 ## Try two independent references
 

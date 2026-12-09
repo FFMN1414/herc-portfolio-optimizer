@@ -2,6 +2,12 @@
 
 Compare equal weight, price-based HERC, HERC informed by business descriptions, and a CVaR optimizer anchored to the semantic portfolio. The program produces dated allocations, gross and net risk metrics, turnover, figures and independent checks. A price-only CVaR control isolates the effect of the semantic anchor.
 
+## Community review
+
+[Release and installation evidence](docs/community/release-review.md) · [Skill listing and scope](docs/community/portfolio-backtest-audit/proposal.md) · [Clean replay and numerical results](docs/community/clean-replay/summary.json)
+
+The HERC Team Skill uses this checkout for its Python programs. Install the standalone auditor directly from its ZIP. New joint PASS reports include the SHA-256 of `verification/artifact_manifest.json`, which identifies the inputs and outputs that both checkers examined. Historical output folders predate this check.
+
 ## Results from two historical stock portfolios
 
 Do companies' business descriptions change the portfolio's exposure to large losses? The table shows out-of-sample daily 95% CVaR after trading costs. Each percentage is the average portfolio loss in the worst 5% of daily outcomes, with fractional weighting at the cutoff.

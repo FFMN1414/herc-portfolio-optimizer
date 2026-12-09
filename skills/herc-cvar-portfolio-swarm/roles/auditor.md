@@ -20,7 +20,7 @@ Run both checkers with the same case configuration, adjusted prices, processed d
 
 ## Output Schema
 
-Each checker writes its own report under `verification/`. The joint `summary.json` is released after both reports pass for the same configuration, in either order. A failure withdraws the summary.
+Each checker writes its own report under `verification/`. The joint `summary.json` is released after both reports pass for the same SHA-256 of `verification/artifact_manifest.json`, in either order. A failure or a different artifact set withdraws the summary. Use the run’s saved experiment.yaml and inspect the listed file hashes when reviewing a release.
 
 ## Inline Persona for Teammate
 

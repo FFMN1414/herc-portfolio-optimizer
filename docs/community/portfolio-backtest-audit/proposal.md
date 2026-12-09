@@ -6,6 +6,8 @@
 
 ## Proposed listing
 
+**What PASS means.** The reported numbers agree with a reconstruction from the supplied inputs under the stated execution and fee assumptions. The auditor cannot establish price-calendar completeness, data authenticity, availability of signals before trading, or profitability. Removing the 50 from a 100 → 50 → 100 price path hides the drawdown. A missing rebalance cannot be inferred without an expected schedule.
+
 Give the Skill adjusted closing prices, dated target weights, starting cash, a fee rate and a reported daily account value or summary metric. It independently rebuilds holdings and cash. It identifies the first date a reported account value differs, shows the trades and fee at that close, and returns a machine-readable verdict. Without reported values, it explicitly labels the output as a reconstruction.
 
 A maintainer can try this without a model key or a finance package. In the worked example the source portfolio switches entirely from A to B. The correct closing value is 9,900. A deliberately faulty ledger reports 10,100. The auditor identifies the 200 difference on the switch date, even though the claimed values agreed the previous day.
