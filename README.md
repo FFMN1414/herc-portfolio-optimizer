@@ -2,6 +2,15 @@
 
 Compare equal weight, price-based HERC, HERC informed by business descriptions, and a CVaR optimizer anchored to the semantic portfolio. The program produces dated allocations, gross and net risk metrics, turnover, figures and independent checks. A price-only CVaR control isolates the effect of the semantic anchor.
 
+## WorkSwarm skills · v1.2.1
+
+Download the skill you need and import its ZIP into WorkSwarm.
+
+- **HERC Portfolio Optimizer** builds portfolio weights and compares tail risk across strategies. Extract the matching source ZIP and point the team at the extracted project folder for the Python scripts and example data. [Skill ZIP](https://github.com/FFMN1414/herc-portfolio-optimizer/releases/download/v1.2.1/herc-cvar-portfolio-swarm.zip) · [v1.2.1 source ZIP](https://github.com/FFMN1414/herc-portfolio-optimizer/archive/refs/tags/v1.2.1.zip)
+- **Portfolio Backtest Audit** independently checks a strategy’s reported results against its prices, target weights and trading fees. The ZIP includes the auditor and examples. A PASS means the reported numbers agree with the values recalculated from those inputs under the stated trading rules. [Skill ZIP](https://github.com/FFMN1414/herc-portfolio-optimizer/releases/download/v1.2.1/portfolio-backtest-audit.zip)
+
+Both ZIPs passed backend import tests on WorkSwarm 0.2.9 and 0.2.10. The HERC example passed all 370 audit checks, and the standalone auditor flagged an omitted trading fee of 200 in the sample account. [Release notes](https://github.com/FFMN1414/herc-portfolio-optimizer/releases/tag/v1.2.1) · [Test results and reproduction steps](https://github.com/FFMN1414/herc-portfolio-optimizer/blob/v1.2.1/docs/community/release-review.md)
+
 ## Results from two historical stock portfolios
 
 Do companies' business descriptions change the portfolio's exposure to large losses? The table shows out-of-sample daily 95% CVaR after trading costs. Each percentage is the average portfolio loss in the worst 5% of daily outcomes, with fractional weighting at the cutoff.
