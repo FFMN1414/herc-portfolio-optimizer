@@ -1,0 +1,8 @@
+Python 3.12.16 WorkSwarm 0.2.10
+IMPORT herc-cvar-portfolio-swarm True
+DISPLAY herc-cvar-portfolio-swarm {"display_name_zh": "HERC 與 CVaR 投資組合優化", "description_zh": "計算投資組合權重，並獨立核對已保存的結果。", "display_name_en": "HERC and CVaR Portfolio Optimizer", "description_en": "Calculate allocations and independently check the saved run artifacts."}
+IMPORT portfolio-backtest-audit True
+DISPLAY portfolio-backtest-audit {"display_name_zh": "投資組合回測核對", "description_zh": "根據所提供的價格及權重核對資產淨值和交易費用。", "display_name_en": "Portfolio Backtest Audit", "description_en": "Reconcile reported values and fees against supplied prices and weights."}
+vectorbt-holding/claimed-metrics.json: observed PASS, exit 0, ending NAV 500
+fee-rebalance/claimed-nav.csv: observed PASS, exit 0, ending NAV 9000
+fee-rebalance/omitted-fee-nav.csv: observed FAIL, exit 1, ending NAV 9000

@@ -1,0 +1,176 @@
+{
+  "2024-01-01": {
+    "tickers": [
+      "SIMBANK",
+      "SIMCHIP",
+      "SIMFOOD",
+      "SIMRAIL"
+    ],
+    "matrix": [
+      [
+        0.0,
+        0.28123438247792554,
+        0.3063859519768758,
+        0.29178211039982577
+      ],
+      [
+        0.28123438247792554,
+        0.0,
+        0.3182743945639813,
+        0.28977296160938126
+      ],
+      [
+        0.3063859519768758,
+        0.3182743945639813,
+        0.0,
+        0.3139754960862634
+      ],
+      [
+        0.29178211039982577,
+        0.28977296160938126,
+        0.3139754960862634,
+        0.0
+      ]
+    ],
+    "active_filings": {
+      "SIMBANK": {
+        "accession": "fictional-SIMBANK",
+        "filing_date": "2023-06-30",
+        "text_sha256": "25ee63b8bb150c0c88f6894d5b1edca8aa1fbb8441d95118cb0618dab9cd075e"
+      },
+      "SIMCHIP": {
+        "accession": "fictional-SIMCHIP",
+        "filing_date": "2023-06-30",
+        "text_sha256": "888392c99caf16c3e17d62c5be40c2190407f6b39555b1f8731206eff088058e"
+      },
+      "SIMFOOD": {
+        "accession": "fictional-SIMFOOD",
+        "filing_date": "2023-06-30",
+        "text_sha256": "f7deb0611b7bc50cd26368c949d3d7e0b602f0baad4059a219f379d549ec3e35"
+      },
+      "SIMRAIL": {
+        "accession": "fictional-SIMRAIL",
+        "filing_date": "2023-06-30",
+        "text_sha256": "83bcc301d1e279befe0a627aca72f29408fcb28b8ca89562bc95f59a8279810c"
+      }
+    },
+    "max_filing_date": "2023-06-30",
+    "point_in_time_ok": true
+  },
+  "2024-04-01": {
+    "tickers": [
+      "SIMBANK",
+      "SIMCHIP",
+      "SIMFOOD",
+      "SIMRAIL"
+    ],
+    "matrix": [
+      [
+        0.0,
+        0.28123438247792554,
+        0.3063859519768758,
+        0.29178211039982577
+      ],
+      [
+        0.28123438247792554,
+        0.0,
+        0.3182743945639813,
+        0.28977296160938126
+      ],
+      [
+        0.3063859519768758,
+        0.3182743945639813,
+        0.0,
+        0.3139754960862634
+      ],
+      [
+        0.29178211039982577,
+        0.28977296160938126,
+        0.3139754960862634,
+        0.0
+      ]
+    ],
+    "active_filings": {
+      "SIMBANK": {
+        "accession": "fictional-SIMBANK",
+        "filing_date": "2023-06-30",
+        "text_sha256": "25ee63b8bb150c0c88f6894d5b1edca8aa1fbb8441d95118cb0618dab9cd075e"
+      },
+      "SIMCHIP": {
+        "accession": "fictional-SIMCHIP",
+        "filing_date": "2023-06-30",
+        "text_sha256": "888392c99caf16c3e17d62c5be40c2190407f6b39555b1f8731206eff088058e"
+      },
+      "SIMFOOD": {
+        "accession": "fictional-SIMFOOD",
+        "filing_date": "2023-06-30",
+        "text_sha256": "f7deb0611b7bc50cd26368c949d3d7e0b602f0baad4059a219f379d549ec3e35"
+      },
+      "SIMRAIL": {
+        "accession": "fictional-SIMRAIL",
+        "filing_date": "2023-06-30",
+        "text_sha256": "83bcc301d1e279befe0a627aca72f29408fcb28b8ca89562bc95f59a8279810c"
+      }
+    },
+    "max_filing_date": "2023-06-30",
+    "point_in_time_ok": true
+  },
+  "2024-07-01": {
+    "tickers": [
+      "SIMBANK",
+      "SIMCHIP",
+      "SIMFOOD",
+      "SIMRAIL"
+    ],
+    "matrix": [
+      [
+        0.0,
+        0.28123438247792554,
+        0.3063859519768758,
+        0.29178211039982577
+      ],
+      [
+        0.28123438247792554,
+        0.0,
+        0.3182743945639813,
+        0.28977296160938126
+      ],
+      [
+        0.3063859519768758,
+        0.3182743945639813,
+        0.0,
+        0.3139754960862634
+      ],
+      [
+        0.29178211039982577,
+        0.28977296160938126,
+        0.3139754960862634,
+        0.0
+      ]
+    ],
+    "active_filings": {
+      "SIMBANK": {
+        "accession": "fictional-SIMBANK",
+        "filing_date": "2023-06-30",
+        "text_sha256": "25ee63b8bb150c0c88f6894d5b1edca8aa1fbb8441d95118cb0618dab9cd075e"
+      },
+      "SIMCHIP": {
+        "accession": "fictional-SIMCHIP",
+        "filing_date": "2023-06-30",
+        "text_sha256": "888392c99caf16c3e17d62c5be40c2190407f6b39555b1f8731206eff088058e"
+      },
+      "SIMFOOD": {
+        "accession": "fictional-SIMFOOD",
+        "filing_date": "2023-06-30",
+        "text_sha256": "f7deb0611b7bc50cd26368c949d3d7e0b602f0baad4059a219f379d549ec3e35"
+      },
+      "SIMRAIL": {
+        "accession": "fictional-SIMRAIL",
+        "filing_date": "2023-06-30",
+        "text_sha256": "83bcc301d1e279befe0a627aca72f29408fcb28b8ca89562bc95f59a8279810c"
+      }
+    },
+    "max_filing_date": "2023-06-30",
+    "point_in_time_ok": true
+  }
+}
